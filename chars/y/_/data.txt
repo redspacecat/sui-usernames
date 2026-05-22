@@ -1,3 +1,6 @@
+y_nx,167953821
+y_____scratch,123825522
+Y_Neko,99856627
 y_addiction,20337555
 y_nk,40027692
 Y__,34394880
@@ -317,7 +320,6 @@ Y_momoka-0623,98888654
 Y_U_read_this,98996343
 y_kinoshita,99270581
 y_anan-kirigaoka,99483339
-Y_Neko,99856627
 y_Monkey-D-Garp,100150383
 y_step,100181607
 y_yfujikawa,100814049
@@ -389,7 +391,6 @@ y_weinroth,122817469
 Y_sha,122855932
 Y_E_E_T_U_S123,123064241
 Y_0315x,123773177
-y_____scratch,123825522
 y_nk_test,124890117
 y_love_scratch,125826886
 Y_Rag,125957781

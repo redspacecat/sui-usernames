@@ -1,8 +1,13 @@
+_Wow_Animations,89353750
 _WarriorCat_,17396325
 _WolfHowl_,17885697
 _Wildfire,31098460
+_Wh0Am1_,119219596
+_We-Are-All-Welcome_,118952381
 _wolf-biite_,37449640
+_Whisp_,60562283
 _Wings-Of-Fire_,7139668
+_Wanderling_,79935742
 _Warrior_Cats_4_Ever,45213087
 _WhiteTopaz_,28341591
 _who_,42375599
@@ -435,7 +440,6 @@ _WaffleKitty_,60362420
 _Watermelongurl_,60470478
 _WotcodeAnimations_,60489387
 _Wings_Of_Fire_Fan_,60506399
-_Whisp_,60562283
 _WoIfI_,60599767
 _Wolfie_Shadow_,60641038
 _Woodland_Star_,60815839
@@ -683,7 +687,6 @@ _Warm_,79719243
 _Waddles_Penguin_,79771490
 _Winrey_,79827372
 _WoF-RP_,79886713
-_Wanderling_,79935742
 _Wxlf_,80000921
 _Wowers_,80052647
 _W31rd0_,80103937
@@ -785,7 +788,6 @@ _Who-I,89219678
 _WOLFYGAMER_,89285406
 _Withered_Bonnie_,89298065
 _Wolf12_,89320068
-_Wow_Animations,89353750
 _Waffle-Weeb_,89368634
 _William_Afton_123_,89493279
 _Wolffire_,89564455
@@ -1096,9 +1098,7 @@ _WalkingDuck_,118175265
 _Wizrad_,118420703
 _WoW_Cow,118487042
 _Wizu_,118885999
-_We-Are-All-Welcome_,118952381
 _wafflesssss_,119176558
-_Wh0Am1_,119219596
 _Wolf_Night,119279406
 _wonyoung_ive_,119352523
 _Wattup_,119971686

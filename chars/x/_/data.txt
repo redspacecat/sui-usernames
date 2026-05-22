@@ -1,5 +1,17 @@
 x__0,24509905
 x_PlatformMaker_x,78490288
+x_Rama_x,167244470
+X_X_Star_X_X,70999235
+x_Clementine_x,158862563
+X_Wolfychu_X,69093057
+x_kirby_x,128861249
+X_BIue-Moonliight_X,69201738
+x_dzzy,126963750
+x_GLACIER,146394952
+x__muyu,150652723
+x_knaar_x,133841055
+x_rusame_x,54311606
+X_-AsH_pLaYzX_-,91332700
 X_Fresh_X,22251677
 x_0,10135672
 x_ERROR_SANS_x,15970360
@@ -843,7 +855,6 @@ X_fiddle,53186101
 x_barrenetxea_go_,53305258
 X_A_N_D_R_E_A_X,53318632
 X__KIZZuBYY__X,53810962
-x_rusame_x,54311606
 X_Hooked_X,54416184
 X_jenny_X,55583325
 X_Moo_Moo_X,55684419
@@ -1107,9 +1118,7 @@ X_ceceR_X,68793179
 X_advice_X,68914573
 X_Gaara_X,68931622
 x_BabyCakes_x,69060937
-X_Wolfychu_X,69093057
 x_BillieEilish_x,69115964
-X_BIue-Moonliight_X,69201738
 X_TR1P0_X,69215226
 x_-0,69219914
 X_FurryBiscut_X,69241994
@@ -1159,7 +1168,6 @@ X_denki-pikachu2_X,70862269
 x_lgbtq_awareness_x,70891777
 X_MarksTheSpot,70926847
 x_xglitchgirlx_x,70986102
-X_X_Star_X_X,70999235
 x__rosie__x,71089101
 X_ASTERIA_X,71090951
 x_un1c0rn_x,71131539
@@ -1568,7 +1576,6 @@ X_BabyYoda,91302116
 x_-TY1ER-_x,91309615
 x_-Tiko-_x,91315035
 x__12345kkkkk,91316802
-X_-AsH_pLaYzX_-,91332700
 x_X_Pro_Coder_X_x,91344037
 x_gamerdemon_x,91491225
 X_oluV_animator,91518804
@@ -2183,7 +2190,6 @@ x_ally,126915110
 x_-Loona-_x,126930218
 X_group,126952181
 X_Sinnie_X,126952890
-x_dzzy,126963750
 X_x_neu_x_X,127001461
 X_Jax_The_Bunny_X,127030718
 x__x_00,127040852
@@ -2220,7 +2226,6 @@ x_Himmothy,128757722
 X_ShOker,128758008
 X_shOcker,128778500
 x_XCinnamonX_x,128826193
-x_kirby_x,128861249
 x_aojdgif_x,128864414
 x_Nekota-Kokone_x,128887236
 x_majula_x,128920845
@@ -2291,7 +2296,6 @@ x_Tokimoto_x,133791509
 X_catx,133836257
 x_a_v_i_e_r2_0_1_2,133836493
 X_tacy,133838342
-x_knaar_x,133841055
 X_Funniestmemes_X,133858656
 x__SERA__x,133943678
 X_Blocks,134205284

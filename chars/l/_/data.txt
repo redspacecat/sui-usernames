@@ -2,7 +2,11 @@ l_____Scratch_____l,79915076
 L_I_C,159729217
 L_I_am_awesome,58800092
 l__alpaca__l,117587540
+l_OCUTUS,62280767
 L_O_A_D_I_N_G,34991778
+l_liu32,164019447
+l_on_l_l_off_l,102420640
+L_enqueteur_le_vrai,135253829
 L_E_E_R_S,33366602
 L_smith13,19249228
 L_Boone,51477388
@@ -689,7 +693,6 @@ L_o_N_e_R-LOVE,62003029
 L_Gamer1,62032096
 l_ecureuil_test,62188987
 L_noobz,62262256
-l_OCUTUS,62280767
 L_6_L,62282495
 l_Ussr_l,62544716
 l__Forgotten__l,62767021
@@ -1079,7 +1082,6 @@ L_Par_cc_2022,102193465
 L_pezCa_hmoney,102212023
 L_G_D_C_,102260474
 L_tlu,102332205
-l_on_l_l_off_l,102420640
 l___chara___l,102523269
 L_M1221,102641749
 L_Scho,102725012
@@ -1361,7 +1363,6 @@ L_Cozacicuc,134464249
 L_soapdevil2000,135021551
 L_E_E_N_Z,135093295
 l_buese,135235565
-L_enqueteur_le_vrai,135253829
 l_c_op,135351537
 l_n_op,135351538
 l_a_op,135351540

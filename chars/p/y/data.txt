@@ -7,8 +7,19 @@ PythonKitten,14388167
 PythonUser54,129542923
 PygmyFalcon,17534547
 PylesSTEMMaster,50749987
+PyroForge,139557195
+py2172,89272767
+pyuregumisuki,152733253
+pyure442,145717006
 pyonM,19424215
+PythonGamer1001,72202915
+Pyrosmosis,127769054
+pyosuke,106169727
+Pythonflight_SF,158492062
 pym6208,24848987
+Pyrrhic_,69847247
+Pyo0-0,80178540
+Python-The_Rainwing,114696230
 PYSON357,24912344
 Pyrote,14325019
 Pyonjo,26639967
@@ -1776,7 +1787,6 @@ Py_thon,69574235
 Pythraithia,69612866
 pys205b,69653873
 python386,69806929
-Pyrrhic_,69847247
 Python_Test19970,69853871
 PyropuffPeak,69904055
 python5353,69922122
@@ -1826,7 +1836,6 @@ python_scratcher,71983746
 pyerman2021,72073891
 python-_-,72086720
 pydupy,72143750
-PythonGamer1001,72202915
 Pyramid_,72427572
 pylmchen,72442638
 Pyost1234YT,72494190
@@ -1952,7 +1961,6 @@ Python101Coder,79929680
 pythonion11,79949362
 PyroKittenGames,79955596
 pynerebecca,79993524
-Pyo0-0,80178540
 Pyscho_,80268963
 PythonGamerz1001,80272308
 PyxLated_,80283961
@@ -2380,7 +2388,6 @@ PyroVanni,105965290
 Python_Tutor,105967510
 pyae_phyo_je13,106071281
 pyae_phyo_je15,106071282
-pyosuke,106169727
 PyromaniacChild,106223107
 pythonlover3,106225433
 PYTHONCATRULES,106225796
@@ -2502,7 +2509,6 @@ pyroli50,114508177
 pyfollowbot,114589859
 PyramidCola,114590638
 pyblore,114600588
-Python-The_Rainwing,114696230
 pyro1721,114736550
 pyroboi1939,114903355
 pyCho707070,114974822
@@ -2772,7 +2778,6 @@ pyafficoder-dev,138744203
 Pyonta2014,138775354
 python-master-2,138976774
 PyriteTheBallPython,139475773
-PyroForge,139557195
 pyetrachicomelo3,139743108
 pyon1023,139850647
 pyrospike123,139927481

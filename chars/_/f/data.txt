@@ -1,14 +1,31 @@
 _Fawn-the-Fox_,88714801
 _Fina-official_,117845122
+_fani_le_alien_,76794936
+_Fire_Star_,53303391
+_Fredbear_Fazbear_,85890177
+_Firedancer101_,100047589
 _fuji,80286407
 _Fern_,14835406
+_free--follows_,115458859
+_Free_stuff_,97483783
 _Foxtail_,16002124
+_Frost-The-Animus_,150032152
+_Friendly-Mimoza_,69470950
 _FrozenFlame_,22267286
+_FBItoons_,105478416
 _friends4ever_,40485692
+_Fearless_Swiftie_,134997334
+_Feefee,92286213
+_fulunn_,158239291
+_FlawessPrincess_,102721853
+_Falling_Tears_,71181590
+_F4fun_,61650839
 _Firestar,44981042
 _Fiddie_,15718126
 _F_R_E_E_,40289176
+_Fooby_,113989977
 _Frisk_Dreemurr,14895107
+_floofii,119717552
 _Floofy_,19815783
 _Fireball_,29801564
 _FriskTheDerp_,16441619
@@ -559,7 +576,6 @@ _FIRE_BREATH_,53007784
 _Fluffy_Bread_,53028802
 _Fright-Fest_,53241308
 _Faded_Dragon_,53279715
-_Fire_Star_,53303391
 _FluffyPuppy,53360909
 _FoxxiClaws_,53442210
 _Frozen2,53446243
@@ -663,7 +679,6 @@ _Freddy_FazBender_,61473087
 _flaminguinho_,61555281
 _FallingStars_,61571307
 _Firedragon_Girls_,61644906
-_F4fun_,61650839
 _Folow_,61667621
 _Final,61670806
 _FluffyDog_,61672895
@@ -849,7 +864,6 @@ _f3,69395263
 _female_tails,69406251
 _feeIing_happy_,69451617
 _FreeIntros_,69457737
-_Friendly-Mimoza_,69470950
 _Fred-Bear_,69486410
 _f4fpls_,69493732
 _fIame,69534305
@@ -887,7 +901,6 @@ _Fuzzy_Wuzzy_,71030679
 _FroggyAnimations_,71081274
 _Fuzzy_Bee_,71168687
 _FULAM_,71172943
-_Falling_Tears_,71181590
 _Firefrost_,71252767
 _Fun-Time-Freddy_,71322309
 _F-4_F_,71323612
@@ -1002,7 +1015,6 @@ _Flowering_Rose_,76568595
 _Filcik_,76607764
 _FNIAbendy_,76738326
 _fads,76790164
-_fani_le_alien_,76794936
 _FantasyCat_,76814284
 _FireFeather-,76860459
 _FNFGamer_,76867866
@@ -1168,7 +1180,6 @@ _FusionStudios_,85548180
 _Fern-,85578604
 _FYR3BLAD3_,85593690
 _Ferncloud_,85824937
-_Fredbear_Fazbear_,85890177
 _F4F_WITH_ME_,85920460
 _Finn_AdventureTime_,86020198
 _fs,86169924
@@ -1290,7 +1301,6 @@ _FreddyFazbear01,92226006
 _Firewolf15_,92256859
 _Fluffy_Puppy_,92264655
 _froggiefandom_,92279165
-_Feefee,92286213
 _Flufus_,92396340
 _froogy_camilo,92444630
 _FiLENAmE_DelETEd,92515133
@@ -1374,7 +1384,6 @@ _Fenerbahce_,96943445
 _Fire-Heart_,97011529
 _FreezingFrosty_,97335699
 _frenchfriesguy_,97339584
-_Free_stuff_,97483783
 _Flower_Rose,97531140
 _Fire_Jumpar_,97625508
 _frogsong,97681938
@@ -1427,7 +1436,6 @@ _final-stage-kirara_,99813849
 _final-stage-sui_,99814131
 _FBI-,99867813
 _final-stage-Rion,99945293
-_Firedancer101_,100047589
 _FloofyDoggo123_,100086328
 _Flower__Blossoms_,100236844
 _fatdog,100311215
@@ -1462,7 +1470,6 @@ _Fox456_,102384491
 _familyperez1245,102547914
 _Failed_,102570380
 _FlowerClaw_,102571370
-_FlawessPrincess_,102721853
 _F4Fs_,102742164
 _F4F_12345_,102747503
 _Foku3_,102820372
@@ -1500,7 +1507,6 @@ _Fat_Cat,105349947
 _frog_jibanyan_,105379099
 _f4f-princess_,105394062
 _Fokusub_,105398327
-_FBItoons_,105478416
 _FuromiSu_,105856976
 _FBIart_,105866290
 _FlowerfellChara_,105868390
@@ -1635,7 +1641,6 @@ _Fluffycloud-,113839325
 _forowa-nihoniti_,113839743
 _Fanb0y_,113876251
 _Follower-Pumpkin_,113880150
-_Fooby_,113989977
 _F25_,114001305
 _f3nda_,114019911
 _free-follow_,114228794
@@ -1654,7 +1659,6 @@ _Featherpaw_,115230381
 _Flamehope_,115313295
 _f4fplease_,115346064
 _fullstop_,115418976
-_free--follows_,115458859
 _FOX_FX,115494493
 _frostobio_,115583400
 _Filtr_,115638873
@@ -1724,7 +1728,6 @@ _Focalors_,119253351
 _FreeFollower_,119288450
 _foxotterslothe-,119288812
 _fifa_soccer_pro,119297693
-_floofii,119717552
 _forestking920_,119781741
 _Flowey_The_Flower_-,119840224
 _Froog-Flower_,119999590
@@ -1917,7 +1920,6 @@ _FreeMusic_,134652212
 _Finnkil_,134686545
 _FreckleTheFurr_,134717598
 _fortunecookie,134821147
-_Fearless_Swiftie_,134997334
 _Frye_,135003523
 _FIRELORDAZULA_,135260359
 _Frost_Icy_,135417259

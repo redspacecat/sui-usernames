@@ -1,5 +1,7 @@
 1TabbyCat,35152286
 1timetraveler,2403115
+1ts_CHLOE,137906370
+1thecrazypotato3,84206647
 1thTHEMASTER,41509620
 1theofficialxpert1,42653002
 1TAVI,32289625
@@ -518,7 +520,6 @@
 1tanium,83187177
 1Turkey1a,83418923
 1tatianak,83675311
-1thecrazypotato3,84206647
 1tylercooldude,84753328
 1tigers36,84774541
 1TacoDog456,84835324
@@ -716,7 +717,6 @@
 1Taylor_lover564,136235723
 1the_evil_Elizabeth,136380164
 1tz_b0chan,136682947
-1ts_CHLOE,137906370
 1TayTea,138993035
 1tzSuper,139088410
 1taylorlex,139143546

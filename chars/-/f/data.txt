@@ -11,6 +11,8 @@
 -fenyx,71408682
 -Falconwing-,35116295
 -foxFX-,77417289
+-fqllen-tearss,117551230
+-Floofyquake-,61709667
 -feathered_roses-,29995205
 -froopymeeb-,57681139
 -Flowerpaw,59439719
@@ -21,32 +23,88 @@
 -fairys,80642995
 -feminism,69888303
 -FloppyAnimator-,71440296
+-fall3n_ang3l-,141975862
 -fireandflames-,24334240
 -Fontify-,11440706
+-Fox_code-,68574119
 -FeathearStorm-,13556848
+-FoxyPaw_TheWolf-,134091760
+-Finn_Animates-,91812326
+-featherr-,69149213
+-FR0G-,74159360
 -ForeverFree-,4646254
+-FriskandChara-,61940820
+-FrxggieBerrii-,109828403
+-Floww,79527855
+-FishO-,58367622
+-FrostyLotus-,114872037
+-FiFiZ-,56608894
+-Flooffi-,99069300
+-Freestuff-,119932760
+-FreeEverything,107215725
+-Freef4f_,62290868
 -FightStream-,35040436
+-fnf_fan_9999_2,149779378
+-FinZ-,126303176
+-Futuristic_Pusheen-,104689067
+-faiirytales,91233055
+-Fower-,100524453
+-four_eyes_sonic-,61203978
 -Frisk-,13690948
+-Fluffy_Dusty-,99501474
+-Fireflies,70823812
+-Fandom-God-,153776345
 -Fabricate-,20860702
+-Floop-TV-,60830822
 -forrest-,8463628
 -Flames-,11164892
+-FestiveToons-,113345858
+-FoIIower-,58051514
 -fluffy-kitten-,52677528
+-FalconFX-,107210925
+-FrostyFoot_TheWolf-,130184071
+-F4F_Guy-,167315164
+-FUZ_H34ARTZ-,106901844
 -FlickeringCandle-,30041275
+-fama-,66841345
+-Female-Dream-Sans-,115440437
 -FeatherStream,25689572
+-FireRocket-,133601400
+-FollowForAll-,159956767
+-Fellower-,64042675
+-FlameIntros,75860366
+-Foxiiii-,63619498
+-FrameWorks-,137353981
+-faerylights,62294622
+-FinnTheFishBowl-,144299489
+-fantatastic,155388517
+-FROOTLOOPS-,144309733
+-fuzzysmiles-,61048185
 -Follow-Everyone-,23433533
+-Freeloveandfave-,71792481
+-FirePot-,168643331
 -Four_BFB-,31159790
+-FalconTheAnimator-,60877325
+-FennecyFoxy27-,80251464
+-flowergirl-,57292567
+-FoxParadox-,88243636
 -Flameystar-,16202711
 -Fyre-,14211748
 -frappuccino-,14773378
 -FloofTrashBag-,24630016
 -FlyinqBirb-,48634396
 -Fernshade-,11665814
+-fasttimes,156103035
 -FrenchToast-,11536584
--FireFlash-,13254434
 -FireStrike-,52480336
 -Frosting-,13452638
+-FireFlash-,13254434
+-FreeEngines-,62974670
 -fallensnow-,27671378
 -FireBlossom-,22999248
+-FantasyCodes-,90753590
+-Foster_Keefe-,126742330
+-forevermore,129396676
 -FloofyKetchup-,25098509
 -forestbreeze-,11561504
 -Flowey-,13594039
@@ -1318,7 +1376,6 @@
 -fraG,56501967
 -Frenzycat2-,56516389
 -froG,56529897
--FiFiZ-,56608894
 -fortnite_,56620672
 -F26ite,56690325
 -FurryMeadow-,56691150
@@ -1343,7 +1400,6 @@
 -Froggii-,57196548
 -foxmantheboss-,57220405
 -FallenNightcore-,57264264
--flowergirl-,57292567
 -Featherleaf-,57299310
 -Flower_boy-,57347408
 -Florida_SH-,57397368
@@ -1359,7 +1415,6 @@
 -Finn_the_Human-,57978114
 -FallenNightcore123-,57997524
 -FireKitty-,58001041
--FoIIower-,58051514
 -F4f4living-,58108016
 -Fire_And_Ice-,58108040
 -FlamePhoenix-,58108089
@@ -1374,7 +1429,6 @@
 -FlatArtist-,58233222
 -Forest_FoxyGirl-,58299600
 -Fnaf_Master-,58353199
--FishO-,58367622
 -FennecFoxes-,58399977
 -FunOne-,58402551
 -FrozenReturn-,58412089
@@ -1543,10 +1597,8 @@
 -FriedTest-,60806402
 -Fire_fighter,60821567
 -frisson,60827681
--Floop-TV-,60830822
 -fabulous,60856983
 -freedesigns-,60857957
--FalconTheAnimator-,60877325
 -FlyingHalo-,60899303
 -FlameKitti-,60913350
 -FluffyPancake-,60916924
@@ -1557,7 +1609,6 @@
 -Faded_Dreams-,61023145
 -fren-,61023801
 -FoxLifeAnimation-,61045021
--fuzzysmiles-,61048185
 -FreddyTheFox-,61054112
 -finite-,61056584
 -funday-,61059358
@@ -1577,7 +1628,6 @@
 -Fear_Me-,61195316
 -FWOGGYdabestrapper-,61196081
 -FAF-,61198268
--four_eyes_sonic-,61203978
 -freef4f--,61206710
 -Floop-Designs-,61207352
 -Flowersplash-,61210115
@@ -1632,7 +1682,6 @@
 -FinolianRepublic-,61685942
 -FoxGaming-,61702198
 -Friedpickle-,61707417
--Floofyquake-,61709667
 -fluffy-gay-boi,61722550
 -fregly-,61739783
 -frodo_potter-,61755319
@@ -1659,7 +1708,6 @@
 -FanArtPerson-,61916862
 -FluffyPuff123-,61925330
 -F_Felix-,61932821
--FriskandChara-,61940820
 -FlightTheorist-,61950756
 -FlipAnimator-,61953951
 -Fluffy_Uni-,61962698
@@ -1718,9 +1766,7 @@
 -Forgedsword-,62251831
 -FrenchieFrie-,62268263
 -FireSong-,62280757
--Freef4f_,62290868
 -FireShadow-,62291912
--faerylights,62294622
 -FuzzieART-,62310379
 -FazeVirus-,62311401
 -Friendly,62318710
@@ -1838,7 +1884,6 @@
 -f-r-a-p-y-,62967693
 -folows-for-fun-,62968113
 -frogi,62969741
--FreeEngines-,62974670
 -Foosty_Gloocoen,62987635
 -Frosty_Games-,62989760
 -feel_somethiing-,63006880
@@ -1911,7 +1956,6 @@
 -FrostAnimator-,63573387
 -fuzzycutie1997-,63577909
 -Frostshadow191-,63584464
--Foxiiii-,63619498
 -Flumiyu-,63632948
 -forgottenswap_sans-,63633504
 -floofy-kitten-,63659245
@@ -1951,7 +1995,6 @@
 -FroggyPotato-,64011995
 -FINNly-,64022797
 -FreshAnimates-,64041839
--Fellower-,64042675
 -Fruty-,64051180
 -funtest-,64087930
 -Fritos-,64109109
@@ -2174,7 +2217,6 @@
 -fluffq,66793761
 -fluffypants,66794884
 -F4F-Today-Tomorrow-,66820937
--fama-,66841345
 -F4F_User-,66848004
 -Fundy-,66848141
 -Fr3d_D3m0n-,66850768
@@ -2276,7 +2318,6 @@
 -FreeIntros,68486132
 -free_foIIow-,68491015
 -firefliies,68569149
--Fox_code-,68574119
 -Futastic-,68576472
 -fox-animator-,68579624
 -Fortnite_Studios-,68586416
@@ -2328,7 +2369,6 @@
 -Free_Intros-,69104552
 -fastcheetah_extras-,69134821
 -Firerose-,69142320
--featherr-,69149213
 -FIap-,69153510
 -famous_scratcher-,69163033
 -Fernez-,69203597
@@ -2497,7 +2537,6 @@
 -FoxyTests-,70781751
 -FlamingBallOfFire-,70819604
 -FlappyAnimations-,70819832
--Fireflies,70823812
 -Fear_,70830161
 -Floating-,70830304
 -Flash_Fury-,70863980
@@ -2594,7 +2633,6 @@
 -FancyCat-,71753876
 -Foxy-_-,71779757
 -FireStar212-,71788063
--Freeloveandfave-,71792481
 -FluffTheBunnyAlien-,71795489
 -flowefell-frisk-,71803163
 -FinnBlade-,71803193
@@ -2787,7 +2825,6 @@
 -fantasy_gamer-,74070779
 -floraliie,74148790
 -FunAnimator-,74152915
--FR0G-,74159360
 -faiith,74182401
 -FrankieTheAxolotl-,74195916
 -freefollo,74236402
@@ -2921,7 +2958,6 @@
 -Foxxidoesscratch-,75817564
 -FnF-Pico-,75824249
 -fo,75853693
--FlameIntros,75860366
 -Fem_Nightmare-Sans-,75870564
 -Fnia-Bonnie-,75877235
 -Fnia_Springle-,75878935
@@ -3239,7 +3275,6 @@
 -FriendlyCandy-,79507464
 -F66-coder,79520970
 -FireW0lf-,79527529
--Floww,79527855
 -frxggie,79528462
 -fxntasy-,79546890
 -ferrets_-,79557451
@@ -3299,7 +3334,6 @@
 -Fierce-Deity-Link-,80192125
 -f-r-o-g-g-h-a-t-t-,80200605
 -FlopffyGrape-,80207476
--FennecyFoxy27-,80251464
 -Fernheart-,80282244
 -FrostyBoy-,80282425
 -FireyGames-,80284249
@@ -3720,7 +3754,6 @@
 -Fnafmangle-,88223112
 -FluffyPuppii-,88227678
 -Fweather-,88229981
--FoxParadox-,88243636
 -FieryCodes-,88253022
 -FrenzyFX-,88273886
 -FIuffyPuppii-,88284503
@@ -3849,7 +3882,6 @@
 -FLAMINGO-0--0--0-,90717532
 -fallingstars--,90723541
 -Fluffy_Kitty-,90729718
--FantasyCodes-,90753590
 -fqith,90772881
 -flowerpower3,90791225
 -Fireforto-,90791714
@@ -3886,7 +3918,6 @@
 -fairyqloss,91180918
 -fqiry,91202855
 -Featherr-softiee-,91224659
--faiirytales,91233055
 -frogieee-,91277946
 -FerretBread-,91279782
 -foop-,91294954
@@ -3915,7 +3946,6 @@
 -Fluufi-,91782114
 -Fox_Dragon-,91806792
 -fqiiry,91809223
--Finn_Animates-,91812326
 -Fay,91819484
 -FrXzen_Animat0r-,91894638
 -FoxMagic-,91908279
@@ -4391,7 +4421,6 @@
 -FluffyHall-,99031739
 -FullSteam-,99032544
 -FaUlTy-,99040089
--Flooffi-,99069300
 -F-O-l-l-W-E-R,99074766
 -funnytooner-,99085349
 -Fluffi-Cloud-,99087466
@@ -4417,7 +4446,6 @@
 -flojo-,99389671
 -faiirytears-,99448005
 -FlightOfFancy-,99470670
--Fluffy_Dusty-,99501474
 -FastAnimator,99521937
 -Fancycat,99526551
 -friends_for_ever-,99539470
@@ -4472,7 +4500,6 @@
 -fluxiia,100402513
 -Fracktion-,100405332
 -FeaRSolveR-,100481822
--Fower-,100524453
 -forestgreen-,100526678
 -Funday,100544247
 -freak1324,100586536
@@ -4658,7 +4685,6 @@
 -figure-,104680528
 -FnF_pr0-,104682982
 -Female_Lunar-,104683886
--Futuristic_Pusheen-,104689067
 -fumi-,104694358
 -Frost-Face-,104734305
 -Fused_Zamasu-,104740197
@@ -4788,7 +4814,6 @@
 -forget-me-,106757827
 -flufy,106760454
 -Frostyy,106835995
--FUZ_H34ARTZ-,106901844
 -floxii11-,106915382
 -Fortniteking-,106930500
 -FiveSeasons-,106943568
@@ -4805,8 +4830,6 @@
 -Foxsu-,107153206
 -Fire_XD-,107177598
 -fallen-star-,107195852
--FalconFX-,107210925
--FreeEverything,107215725
 -FreshInk,107217272
 -FROGEE-,107221219
 -floralia,107224504
@@ -4922,7 +4945,6 @@
 -FireworkGames-,109821296
 -FaeriieDxst,109824138
 -FollowDude-,109826120
--FrxggieBerrii-,109828403
 -firebirdXD-,109832729
 -FlipSter-,109843679
 -F4F-Is-Cool-,109845719
@@ -5076,7 +5098,6 @@
 -FreeFollowz-,113261309
 -Firelight846-,113303342
 -F4F--F4F--F4F-,113337786
--FestiveToons-,113345858
 -FortuneTeller-,113350222
 -fciry_duxt-,113358812
 -Fluopiscine-,113359479
@@ -5138,7 +5159,6 @@
 -frenchfries,114648425
 -fem-kiri-,114715807
 -FunnyToons_,114741390
--FrostyLotus-,114872037
 -FreeFollowing-,114883854
 -Fawnheart-,114884315
 -FAZ-TATOE-,114901107
@@ -5169,7 +5189,6 @@
 -finleyy-,115383854
 -FOR_HAN-,115391136
 -Flappy_Boi-,115438299
--Female-Dream-Sans-,115440437
 -FalconaTheAnimator-,115461268
 -fiy_6190-,115461317
 -Frost-Wolf-,115462163
@@ -5290,7 +5309,6 @@
 -FLUFF1Ee-K4KA-666-,117526304
 -F4F-exp,117528113
 -FlameBolt-,117550271
--fqllen-tearss,117551230
 -funny-animati0n-,117553732
 -F0rrestF1re-,117557944
 -FoxyCove-,117579403
@@ -5383,7 +5401,6 @@
 -fun_size-,119683280
 -Fallenstorm-,119718302
 -FRANCHITO-,119816779
--Freestuff-,119932760
 -FriedPanCake-,119983429
 -Flamefall-,119986341
 -FjordEquestrian-,120030187
@@ -5606,7 +5623,6 @@
 -funbeefydiefacts,126234925
 -freefollows123-,126241316
 -Finn-_,126264090
--FinZ-,126303176
 -Furina-Focalors-,126306807
 -F0xY_MASK-br0-,126311102
 -Fizzle-,126380420
@@ -5633,7 +5649,6 @@
 -FXstudios-,126713186
 -FourandXBFB-,126713795
 -fxirylights-,126715929
--Foster_Keefe-,126742330
 -FreeFollowzzzz,126746475
 -FuntimeFoxy27_,126752456
 -Freebies_Are_Blu3-,126756060
@@ -5768,7 +5783,6 @@
 -Followingall_,129312111
 -flipz-,129328909
 -FancyAlt-,129357733
--forevermore,129396676
 -FlippyFX-,129399302
 -Flapjack_Cardinal-,129446950
 -FantasyStudios-,129450939
@@ -5799,7 +5813,6 @@
 -Fungicat-,130100996
 -FluffyVilot-,130167368
 -Fri3nds_4_eva-,130183778
--FrostyFoot_TheWolf-,130184071
 -Fleetway-Sonic-,130185433
 -FUREADO-,130215955
 -FixoAlt-,130218821
@@ -5854,7 +5867,6 @@
 -Follow_,133551207
 -F4FisGreat-,133562582
 -F1SHYZ,133589208
--FireRocket-,133601400
 -fidough-,133813454
 -FALLEN_CAT-,133826392
 -FollowsForYou-,133839596
@@ -5869,7 +5881,6 @@
 -ForGodSoLoved-,133999695
 -FreeFollows_,134000027
 -FlipYT-,134022979
--FoxyPaw_TheWolf-,134091760
 -FeenixFlame-,134097214
 -fallen_demon-,134358374
 -Flooffurter-,134398550
@@ -5954,7 +5965,6 @@
 -fl0raaa,137320529
 -FlareToonz-,137332310
 -FurriesCousin-,137332619
--FrameWorks-,137353981
 -floofyfluff-,137354421
 -F4F_Scratcher-,137444372
 -Frisky__Heeler-,137457588
@@ -6124,7 +6134,6 @@
 -Fem_Blue-,141959896
 -freshmen-,141960736
 -foreverfruit-,141969215
--fall3n_ang3l-,141975862
 -Fluffypotato123-,142004345
 -Foxyfan500-,142013375
 -famous-toons-,142052779

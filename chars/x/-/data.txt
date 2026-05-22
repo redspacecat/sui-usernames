@@ -3,10 +3,16 @@ x-Sprout-x,69663224
 x-squared,64619623
 x-cube,626860
 x-space,36302885
+x-Katniss-Everdeen-x,117971134
 X-Arrow,41012172
+x-starii-x,64729301
+X-Major,110610001
 x-X-Springtrap-X-x,46912466
 x-Bakugou-x,49637416
 X-Marshal,49497681
+X--Ally--X,120820959
+X-Blast,79438387
+X-SocksOnPawz-X,169717404
 X-PaperJam-X,21507914
 X-TaleSans,17973926
 X-W,21811625
@@ -825,7 +831,6 @@ x-SoMeOnE-x,64567706
 x-Kay-x,64608901
 X-Stanley-X,64640577
 X-Lotol,64694477
-x-starii-x,64729301
 x-ian,64740433
 X-ProxyProductions-X,64784990
 X-RAY789,64845370
@@ -1197,7 +1202,6 @@ X-6,79349228
 X-HinaMidoriya-X,79364970
 x-Potya-x,79372942
 X-Raindrop-X,79413419
-X-Blast,79438387
 X-xKate_Samax-X,79449533
 X-Mayu-Maghe-X,79468155
 x--AURORA--x,79477679
@@ -1887,7 +1891,6 @@ X-key-0,110387600
 x-x_ki_x-x,110496697
 x-X-Dream-X-x,110545219
 x-XFigureX-x,110545737
-X-Major,110610001
 x-thetinyfrog-x,110736509
 X--Alphys,110872117
 x-TheNeoNinja-x,110880730
@@ -2006,7 +2009,6 @@ X-BOX-RRR,117690074
 x-doggies-x,117700737
 x-denki-dude,117725951
 X-_MOONSTONE_-X,117926554
-x-Katniss-Everdeen-x,117971134
 X-tihaya-X,117992401
 x-_ThatGuy_-x,118013985
 X-_-anonymous-_-X,118044151
@@ -2050,7 +2052,6 @@ x-Stawy-Cl0udS-x,120809299
 X-DuckAnimations-X,120815422
 X-traa,120819046
 X-TEST,120819081
-X--Ally--X,120820959
 x-and-rex,120838105
 x-__-0,120936108
 X-TwoBirdsOnAWire-X,121234407

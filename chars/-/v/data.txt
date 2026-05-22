@@ -6,10 +6,27 @@
 -vanillamochabear-,69533560
 -vertigo,14743591
 -Violet_Rose-,28795079
+-VortexTV-,100479828
 -VexSans-,36020619
+-vivex-,129957984
+-vxntage_,81511078
 -VanillaWafers-,21358051
+-VannilaBean-,56262221
+-Viper,79995211
+-v-TensaI-v-,137890776
+-Vanitas,82081393
+-Vulpes-,58833482
+-vaniIIacake-,92592404
+-vibinqq,89519848
+-voidspace-,116816474
 -Vuton-,21161081
+-vxlpes-,119299655
+-Venxy-,71574228
+-Valetta-,119253865
 -VannyPaws-,23980637
+-vanillamilk-,56821953
+-ValleyQuail-,112751391
+-Vect0rV1per-,162982211
 -Vectoriii-,52571788
 -Vaporwavee-,49514724
 -VioIet-,24199870
@@ -362,9 +379,7 @@
 -Void_Termina-,56089247
 -Vannesa-,56102728
 -ViviStar-,56258526
--VannilaBean-,56262221
 -vLiLiv-,56496228
--vanillamilk-,56821953
 -vanillaicecream-,56980815
 -Viocat-,57045064
 -VanillaMellow-,57062295
@@ -380,7 +395,6 @@
 -vaniilla,58109428
 -Vox-,58429001
 -VSAA-,58690384
--Vulpes-,58833482
 -VladMap-,58848166
 -Valkyrie_Cain-,58991923
 -Voice-of-Juniper-,59156234
@@ -704,7 +718,6 @@
 -Vxrtex-,71493675
 -virgle-sanders,71506149
 -ViciousBee-,71507860
--Venxy-,71574228
 -vibxy-,71607975
 -VirtualAnimator-,71652112
 -Virgooo-,71654974
@@ -888,7 +901,6 @@
 -voltt,79904049
 -vxniilla-,79977931
 -vxniiIla-,79978232
--Viper,79995211
 -VPR_Playtime-,80001804
 -violets,80013648
 -Violet-evergarden-,80107094
@@ -915,14 +927,12 @@
 -v-b,81291862
 -V-L-,81319182
 -VirgoC-,81326105
--vxntage_,81511078
 -VioletOS-,81652684
 -villain-deku_,81673917
 -vanilla-cream-,81690425
 -valerii,81842055
 -Villan-Katsuki-,82048584
 -vent_account-,82074562
--Vanitas,82081393
 -virtualization-,82111500
 -ViperWOF-,82375769
 -VentiBard-,82408440
@@ -1050,7 +1060,6 @@
 -vaIkyrie,89208331
 -Vert-,89307374
 -Valarica-,89324362
--vibinqq,89519848
 -Vaporeon_Water2,89528455
 -Valk-,89535884
 -Vv_wow_vV-,89547445
@@ -1090,7 +1099,6 @@
 -violet_tea-,92130772
 -Venomz-,92210231
 -VioletSkies-,92521099
--vaniIIacake-,92592404
 -vepax-,92677665
 -Vibezs,92681050
 -Vulture,92792018
@@ -1196,7 +1204,6 @@
 -Vin100-,99934470
 -V1nC3nT-,100416446
 -Vareli-,100417012
--VortexTV-,100479828
 -Verycode-,100822081
 -viylow-,100885082
 -Virginia-SH-,101094443
@@ -1356,7 +1363,6 @@
 -V-Game_123-,112558612
 -VVolfrey-,112572420
 -VintxgeDreams-,112599035
--ValleyQuail-,112751391
 -Veld-,112887867
 -Vanilla_Midnight-,113027542
 -VintageLove-,113160223
@@ -1405,7 +1411,6 @@
 -voxelcode-,116807353
 -VICOLOR-,116815072
 -Vesta-VA-,116815090
--voidspace-,116816474
 -Venus-Aethetic-,116901202
 -VoltageToons-,117009721
 -vxnillacake-,117109555
@@ -1435,9 +1440,7 @@
 -VrtoyTronty844,118703842
 -VoidBat-,118773555
 -VoiceActor_,118787072
--Valetta-,119253865
 -Void_Sans-,119283255
--vxlpes-,119299655
 -Vix_Amori-,119385032
 -VirtualSheep-,119511727
 -Vintage_Cat-,120012710
@@ -1563,7 +1566,6 @@
 -Vlock-,129742754
 -vaamp,129771158
 -vox-offical-,129800521
--vivex-,129957984
 -Vox_EnemyTV-,130072775
 -vscr,130091922
 -venusberry,130314612
@@ -1658,7 +1660,6 @@
 -VenomAnimator-,137587730
 -v0gue,137695914
 -vidCode-,137877873
--v-TensaI-v-,137890776
 -validcodes-,137900273
 -violets-violin-,137903749
 -VelvetHues-,138074163

@@ -3,13 +3,26 @@ qwip_,57426801
 qwertyNG,2508105
 Qwizzical,63082601
 qwertyisabadpassword,22468998
+qwOrty_duck,121215170
 qwertyuiopyuuyan,17022148
 qwert320,23374
 Qwertly,18102244
-Qw61053,24799695
+QWERTYDAY,64368698
+qweasdzxcv21,111190282
 Qwerty,6562
+Qw61053,24799695
+qwertyuiop9_9_9,100077347
+qwertyplus,146542776
+qwertysdaf,100487821
 qwertyisbad,52182047
+Qwaxy,84693366
+Qwertyl_,103531041
+qwertypop37,68951743
+qwocgvi32,157866487
+qwiell,162284509
+qwertynews,77874439
 qwertyuiop,47115
+Qwertyuio-_-,56260646
 qwp168,41908804
 qwertyyjiop,2275135
 qwertyuioplo12,32754608
@@ -2643,7 +2656,6 @@ qwertyopzxcv2,56096114
 qwertyno,56130400
 qweensphero,56224726
 qw_,56244270
-Qwertyuio-_-,56260646
 QwertyTheQueen,56292477
 qwerty_coder1234,56359786
 qwljdihopdsfjj,56397572
@@ -3025,7 +3037,6 @@ QwertyZelda,64360499
 qweenM2009,64360808
 QwErty_BtW--,64361869
 qwerty5291,64364319
-QWERTYDAY,64368698
 qwertyduck1234,64383077
 qwertyuioop2030,64386257
 qwsedrfghj,64506700
@@ -3217,7 +3228,6 @@ qwertyuiopask,68870366
 qwertyuiop_qqqqqqqq,68892937
 qwerty_the_toad,68922074
 qwq12347379,68937461
-qwertypop37,68951743
 qwertywerp123,68955595
 QWRTYHGFDSAZXCVB,68957480
 qwerty-test,68986783
@@ -3513,7 +3523,6 @@ qwsdfghfdscvbnm,77777810
 qwert101qwerty,77800422
 QwertyFries,77850415
 Qw3rty_ytr3wQ,77867330
-qwertynews,77874439
 qwertyuiop0975,77889961
 qweeeeeeeeeeeeeeee,77901054
 QwertyX05,77907838
@@ -3696,7 +3705,6 @@ qwerty_took_over,84506495
 Qwaq_codes,84582971
 qwvx,84648517
 qwertQUART,84673166
-Qwaxy,84693366
 qw_wp,84714147
 qwertylilboi,84758418
 qwertyispassword2x,84868988
@@ -4171,7 +4179,6 @@ qwertyuiopratio,99924086
 qwert-ali,99989444
 qwerty731,99991328
 qwerty_yesss,99997903
-qwertyuiop9_9_9,100077347
 qwerty9985,100138890
 qwertyuiopbomb,100146393
 Qwerty12ytlolll,100150432
@@ -4193,7 +4200,6 @@ qwqwzzz,100295747
 qweaar,100366393
 Qwerty2345689,100434270
 qweng27,100465379
-qwertysdaf,100487821
 qwerty12137,100488871
 Qwerttz67,100519780
 qwerencia,100521679
@@ -4299,7 +4305,6 @@ Qwizdy,103488464
 qwerty1120k,103496479
 qwertyuiopdff,103499379
 QWERTY_BOY0710,103514894
-Qwertyl_,103531041
 Qwarkk,103534367
 QwertyI_,103568747
 qwertyx567,103589880
@@ -4535,7 +4540,6 @@ qwerty11ytrewq,110955622
 qwerty-uiop24,110982769
 qwq2023,110988780
 QwertyParrot,110999924
-qweasdzxcv21,111190282
 qwertyuiop67676767,111220941
 qwerty0719,111263026
 qwerty0729,111263144
@@ -4804,7 +4808,6 @@ qwertyophjsxjewdgbx,120921739
 qwerasdf666,120944582
 qwe_koukoku,121125682
 QweenJean1,121183350
-qwOrty_duck,121215170
 qwertyuio1432,121223476
 qwirfoiewfj,121229175
 qwertyuiopBOY,121403876

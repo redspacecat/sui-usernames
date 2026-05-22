@@ -1,6 +1,8 @@
 N-Wear,34252
+N-Hiro626,89238627
 N-Khamis,19244659
 n-seito,22442933
+n-sou,90732025
 n-jr_teacher,42437641
 N-Hacker,52808382
 n-y-n-a,32726116
@@ -372,7 +374,6 @@ N-_scratch_-N,87845615
 N-a-t-s-u-k-i,88717996
 N-Hiro,89089626
 N-sNiF,89203984
-N-Hiro626,89238627
 N-Hiro2,89315150
 N-Thik,89390123
 n-lesson,89456755
@@ -381,7 +382,6 @@ N-Hiro_2,90125535
 N-4-Y-4,90164043
 N---,90391973
 N-KRYPTO,90433283
-n-sou,90732025
 n-o-n-a-m-e-i-m,90966625
 N-gaugesuki,91019149
 N-kacper,91188450

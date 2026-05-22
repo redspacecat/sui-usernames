@@ -1,5 +1,6 @@
 -DinoGolden-,135436681
 -Destinesia-,104519654
+-Dragovenator-,118085083
 -diamondrose-,45076643
 -Denvision-,85257037
 -Diamoney-,65800228
@@ -7,24 +8,82 @@
 -Diamondheart-,9502906
 -Darklord-,20938607
 -Detective_Conan-,53538420
+-Doki_Doki-,61060191
+-DoestarTheDevil-,71392620
 -Diamondfox-,60406646
+-DigitalMaster-,66410860
+-Disney_Nerd-,72642900
 -Drizzle-,17309118
 -DancerRJV-,28977219
+-Danner-,144862646
+-duxx,76719044
+-Dew_Leaf,164324966
+-donte-,66351318
+-demiboi,80991230
+-desertduo-,123516435
+-DrippyAnimator-,64213807
+-Donarudopoteto-,155668032
+-DAIM-,72350360
+-DonutsRock-,72716316
+-dark_wolf,71769012
+-Dreams,65010015
+-dreamyy,62921707
 -Dreamfeather-,25499172
+-Dog-Kawauso-,140334179
+-DragonToons-,99166107
+-doter-,83019522
+-DinkTrap-,66241866
+-DaveAnimates-,142537531
+-DerpCreator-,67628195
 -DoodlePaw-,17491081
+-DuaX-,66584454
+-DizzyIzzy-,97326557
+-Delilah_-,63288506
 -DangerFloof-,34048373
 -Deltoid-,19491221
+-duppy-,76064209
+-dqwn,72516148
+-DigestingPanini-,59047262
+-Doliphin-,63622049
+-Doodle-Frog-,134526085
+-DilweedStudios-,61306619
 -Doodlemaster-,18973064
+-Drizz,154799575
+-dynamite_,146724442
+-dreamyq-,74704160
 -DoubleBubble-,25348921
+-dazzle_lime-light-,61167133
 -Doge-,3819505
+-doodling-,78547670
+-devon,70034076
+-DEAD-GAME-,78171877
+-DuskAmethyst-,118437696
+-Diamondshine-,59877456
 -DoodlePoodle18-,50788723
+-Delhi-,110660614
+-drexmy-cloudz-,74006340
+-Dusk-The-Fox-,78439368
+-dreamii-stxrs-,141886095
 -DiNamIK_UA-,21705838
+-DrScratch-,153815835
 -Duckie-,15613182
+-Dreamwhiskers-,152178691
+-DumbToons-,92676665
 -Depression-,16720203
+-drexmyStxrs-,74619935
+-DrumFX-,79635937
 -Donutella-,28200810
+-debitt-,117140260
+-Deer-Jinx-,159096179
 -Draco-Malfoy-,27647326
 -Dustii_Wxlf,46990641
+-DaNGeRoUs_HeRmEs-,167324655
+-DrippyBacon-,140923489
+-Dylan-The-Dork__,71523282
 -Delta-,3755345
+-DEVILSIMP-,120672351
+-Demonic_Rabbit-,59344248
+-Days-,59642644
 -dreamiinq-,38924118
 -Dawnfeather,52335377
 -DevelopedSpace-,8540504
@@ -1314,7 +1373,6 @@
 -dekorp-,58997997
 -DogsRgreat_Test-,58999739
 -ducks,59004986
--DigestingPanini-,59047262
 -DabzTV-,59048686
 -Dystopian_Fantasy-,59085992
 -Doomswipe-,59107747
@@ -1333,7 +1391,6 @@
 -dystinct-,59255903
 -Diamondy-,59256115
 -dripinq-raiin-,59260473
--Demonic_Rabbit-,59344248
 -DreamJewel-,59346039
 -DaDaDaDaDa-,59371318
 -Dillboy-,59390744
@@ -1363,7 +1420,6 @@
 -DoroinAnimates-,59623078
 -Dandi-89,59626441
 -DoodAnimations-,59640855
--Days-,59642644
 -dragonsanimations-,59689477
 -Davie504-,59712213
 -Dandi_Sempaii-,59724787
@@ -1374,7 +1430,6 @@
 -Derp-De-Derp-,59820672
 -Dripper-,59834160
 -Dwayne_Johnson-,59836203
--Diamondshine-,59877456
 -dolly-,59888735
 -DS-Dark_Spritez_YT,59891727
 -DressyStudios-,59905834
@@ -1494,7 +1549,6 @@
 -dreamyy-,61051882
 -DidYouKnow-,61055628
 -Darth_Coder-,61055899
--Doki_Doki-,61060191
 -Ditto123-,61065670
 -DarkRobin-,61073286
 -DhilIy-,61075687
@@ -1505,7 +1559,6 @@
 -Dobro-,61106098
 -Detrevni-,61117391
 -Dodgee,61120786
--dazzle_lime-light-,61167133
 -duckless-,61196220
 -DeltaTriesToAnimate,61198355
 -deekisthetics-,61201254
@@ -1524,7 +1577,6 @@
 -dd44Test-,61296136
 -doved-,61299076
 -DarkYodaStudios-,61303193
--DilweedStudios-,61306619
 -Draqons-,61330461
 -DAN-_-TDM-,61342629
 -Dappledsky-,61347348
@@ -1749,7 +1801,6 @@
 -Dreamymusiq,62901916
 -Delta-Science-,62913212
 -Drum-,62916400
--dreamyy,62921707
 -Dolfin-,62929836
 -Doki_Night-,62930789
 -Derpy_CatBTW-,62964830
@@ -1784,7 +1835,6 @@
 -DreamNotFound-,63269890
 -Design_Sans-,63281661
 -DiamondBirdTest-,63285104
--Delilah_-,63288506
 -DeckTheFaves-,63292092
 -DoeLeap-,63298663
 -dropletlogos-,63309991
@@ -1817,7 +1867,6 @@
 -DJDUDE-,63561111
 -DerpLight-,63575403
 -Dreamy-Soul-Friend-,63578112
--Doliphin-,63622049
 -DesertSnek-,63624683
 -darkfalcon-,63625098
 -DragonDrago-,63681901
@@ -1858,7 +1907,6 @@
 -Ds_Blue-,64121827
 -donutKing123,64129729
 -DryerHyperion-,64195412
--DrippyAnimator-,64213807
 -dontstopmenowww-,64225852
 -Dawn_Schafer-,64229371
 -DixieDamelio-,64239590
@@ -1926,7 +1974,6 @@
 -Doppi0-,64951023
 -DoraStudios-,64979557
 -Diamond-Animations-,65002642
--Dreams,65010015
 -DumandDummer-,65011348
 -DeltaAnimations-,65021751
 -Deku_Shipper_,65037949
@@ -2042,17 +2089,14 @@
 -Dreamxx-,66218734
 -DokiDokiDoki-,66237736
 -dmtv-,66239106
--DinkTrap-,66241866
 -DollifyMaker-101,66256236
 -din-,66297009
 -DOGS4LIFE,66310842
 -Dark-star-,66335072
--donte-,66351318
 -DadBlue-,66371840
 -daffodiltears,66378289
 -DreamyClouds-,66379831
 -D_U_C_K-,66381659
--DigitalMaster-,66410860
 -DehydratedWater-,66421042
 -DDKMAPS-,66421444
 -donutbutter-,66438497
@@ -2075,7 +2119,6 @@
 -Daily_RohanKishibe-,66534831
 -DarkShadowHayden-,66578322
 -Dark_Link-,66580049
--DuaX-,66584454
 -DaBlueGames-,66588343
 -Dance-Moms-,66600101
 -DevilWolf-,66601906
@@ -2159,7 +2202,6 @@
 -doctor-ramune-,67591664
 -Dex,67602515
 -DaBlueNinja-,67621961
--DerpCreator-,67628195
 -DrTest-,67628893
 -DrWaffles-,67634857
 -DA,67637539
@@ -2424,7 +2466,6 @@
 -DarkieAnimations-,69971567
 -DesignerKitty-,69975211
 -Dark-Skies-,69984551
--devon,70034076
 -DreamCraft123-,70038504
 -DaRealGamer-,70049613
 -Dabbyboy-,70050228
@@ -2577,7 +2618,6 @@
 -DumbAnimator-,71384238
 -DreqmShades,71387453
 -Da-Potato-,71391948
--DoestarTheDevil-,71392620
 -Datadrone-,71394643
 -Depresso-Expresso-,71395875
 -demon_tater-,71397458
@@ -2594,7 +2634,6 @@
 -daichi-kun-,71494205
 -DeIta,71499022
 -dessertanimations-,71508182
--Dylan-The-Dork__,71523282
 -DarthVader101-,71527651
 -DerpyGurl-,71529093
 -DxathIsntScary-,71530417
@@ -2622,7 +2661,6 @@
 -Delicacy-,71745598
 -Dragon_boy-,71746459
 -DreamWasTaken-REAL,71749422
--dark_wolf,71769012
 -DinoNuggies,71777077
 -darkhope-,71791439
 -dream-team,71793373
@@ -2675,7 +2713,6 @@
 -DogeHacker-,72344985
 -D-Deku-,72346835
 -Danos-,72347646
--DAIM-,72350360
 -Devour-,72350909
 -Designer123-,72365669
 -Doofenshmirtz-,72394401
@@ -2692,14 +2729,12 @@
 -DrawingForever-,72503334
 -DerpTale-Sans-,72506465
 -Denki_Kaminari-_,72509387
--dqwn,72516148
 -DR3AMSC4PE-,72565936
 -D_sibs_not_solo-,72571955
 -DumbyAnimations-,72573100
 -DeathJones-,72585216
 -DAlM-,72587239
 -DoodleDude-,72598829
--Disney_Nerd-,72642900
 -DoggyGamer-,72655233
 -darliqxsky-,72672846
 -dxrkstars-,72674641
@@ -2709,7 +2744,6 @@
 -Donutfan123,72696409
 -drizzle,72704146
 -Duman_Meow-,72715862
--DonutsRock-,72716316
 -D-J,72725956
 -DigitalArtist-,72730539
 -DoggoBot-,72747133
@@ -2810,7 +2844,6 @@
 -Deku-Izuku_Midoriya,73970886
 -depressed_12,73979331
 -Dragonn-,73988172
--drexmy-cloudz-,74006340
 -dqwn-,74025593
 -dream_it-,74061808
 -d0gl0v3r-,74104520
@@ -2854,7 +2887,6 @@
 -DigiCityAnimations-,74588285
 -Ded_Kid-,74609131
 -dxngxnrxnpx-,74614026
--drexmyStxrs-,74619935
 -Dark-Pheonix-,74627905
 -DryerB-1000,74648664
 -DollOthers-,74649247
@@ -2862,7 +2894,6 @@
 -DepressedArtist-,74687095
 -daph,74690679
 -Dragie-,74693947
--dreamyq-,74704160
 -DoTheImpossible-,74707087
 -dino_code-,74711241
 -DoomzDaazTEST-,74715290
@@ -2985,7 +3016,6 @@
 -descharme_vibez-,76019909
 -Dawnduskq-,76022160
 -DinoDude-,76058515
--duppy-,76064209
 -doja-gal-FAN,76069983
 -dathomir-,76093020
 -DeathMelon-,76129704
@@ -3045,7 +3075,6 @@
 -Dafter-,76700954
 -Device-,76711307
 -Dream_NotFound-,76717063
--duxx,76719044
 -D-e-p-r-e-s-s-i-o-n,76721886
 -DesignX-,76722563
 -DracoFan-,76728226
@@ -3170,7 +3199,6 @@
 -diorvity,78146807
 -Desings-,78146809
 -DemonTricky-,78147005
--DEAD-GAME-,78171877
 -DragonSongs-,78181430
 -DisneyNerd-,78221671
 -DawnfIower-,78228149
@@ -3186,7 +3214,6 @@
 -Dawn_peIt-,78339061
 -diizzy,78351055
 -DonutTest-,78394980
--Dusk-The-Fox-,78439368
 -Dr_Rainbow-,78440831
 -danny-coder-45,78451602
 -Dophie-,78452436
@@ -3206,7 +3233,6 @@
 -Duckie_Alt-,78544270
 -DL3-,78545536
 -DreamCloud_Studios-,78546575
--doodling-,78547670
 -Dreamiistxr,78550109
 -DeathCoder-,78574991
 -dancerr,78578423
@@ -3310,7 +3336,6 @@
 -DragonLordWave-,79614895
 -Darkriver-,79622683
 -Doughnut-_,79628750
--DrumFX-,79635937
 -Damsel-1800-,79641236
 -DxDCodes-,79642423
 -DJM-,79658526
@@ -3414,7 +3439,6 @@
 -Deku16-,80921635
 -Demon-Ravioli-,80926287
 -DR,80927667
--demiboi,80991230
 -DeltaHollow-,81002595
 -demon123-,81088960
 -dreamyxtears-,81137996
@@ -3530,7 +3554,6 @@
 -DreamStone-,82989985
 -DreamEntertainment-,83012261
 -ddlcmc-,83014595
--doter-,83019522
 -DudeBanners-,83023780
 -dolphin_games-,83023807
 -DojaCat-,83032057
@@ -4070,7 +4093,6 @@
 -DANCEMONKEY-,92656918
 -DavesAIgebraClass-,92657594
 -Dewflower-,92671600
--DumbToons-,92676665
 -dragonwhite-,92692647
 -DOOMSDAY-CROC_104-,92695048
 -dawns-cafe-,92695509
@@ -4336,7 +4358,6 @@
 -depressed-ghost-,97202027
 -DreamMan-,97241704
 -Draw_So_Cute-,97293373
--DizzyIzzy-,97326557
 -DeapMations-,97326988
 -DARKPHANTOM,97344801
 -D-E-L-E-T-E-D-,97363258
@@ -4474,7 +4495,6 @@
 -Destroyah-,99091933
 -Dark---,99113530
 -dreamiiy-,99133916
--DragonToons-,99166107
 -Dusks-End-,99169673
 -Dust-chara-,99170541
 -DumTest,99173996
@@ -5047,7 +5067,6 @@
 -DEIM0S-,110546807
 -Domeray-,110564539
 -DOGE2012-,110574764
--Delhi-,110660614
 -dollypix-,110665630
 -DJ-Dan-,110675451
 -Dark-Markery,110736510
@@ -5372,7 +5391,6 @@
 -decisive_demon-,117107939
 -Dabot-510-,117120847
 -DISTRAUGHT-,117124809
--debitt-,117140260
 -Dark-sea-,117140746
 -DragonWood-,117140769
 -DeepSigns-,117150634
@@ -5428,7 +5446,6 @@
 -derpydonuts-,118054822
 -Da1ForU-,118068233
 -Decorum-,118077475
--Dragovenator-,118085083
 -DolphinWhale-,118088520
 -draculauraa-,118089055
 -DJ-Elliot-,118102025
@@ -5450,7 +5467,6 @@
 -Dakarai-,118425130
 -Dyno289,118428557
 -DatCandyGIRL-,118433214
--DuskAmethyst-,118437696
 -dasabi,118480931
 -Demon_Slayer_Fan-,118496990
 -d_0-,118535982
@@ -5501,7 +5517,6 @@
 -DarthVader_sith,120659955
 -DarkVoid-,120660335
 -december_flower-,120663027
--DEVILSIMP-,120672351
 -DemonDoodles-,120680161
 -DOCTOR-REAL-,120695242
 -Demon_Lord-,120712358
@@ -5578,7 +5593,6 @@
 -DarkxWolf17-,123300319
 -DipperPines,123371251
 -Daanisy1234-,123497352
--desertduo-,123516435
 -Deerheart-,123523156
 -doudo-,123524579
 -deqth-alt-,123540119
@@ -5931,7 +5945,6 @@
 -DaKorb-,134389472
 -dried-mangos-,134506473
 -DiMaIsSoCoOl-,134524868
--Doodle-Frog-,134526085
 -dipper_art-,134531761
 -dizzydaisy-,134532629
 -Doughnutty-,134548837
@@ -6113,7 +6126,6 @@
 -dragonberry-,140265059
 -DaisyNotFound-,140279776
 -DXRanimations-,140325378
--Dog-Kawauso-,140334179
 -divai,140339217
 -Derp-Toons-,140390241
 -Dawnbloom-,140415554
@@ -6136,7 +6148,6 @@
 -DRAGONS-STRONGHOLD-,140695132
 -DevWest-,140705653
 -Denchuhs_,140906028
--DrippyBacon-,140923489
 -d3lic4te-,140924300
 -Delic4te-,140924388
 -dollicreame,140928755
@@ -6167,7 +6178,6 @@
 -DOGDOG,141787044
 -Diana_Diamond-,141851712
 -Dragonball-King-,141867970
--dreamii-stxrs-,141886095
 -Dixxie-,141933287
 -dragonforce-,141981256
 -DaisiesDreams-,141987246

@@ -8,14 +8,18 @@ tchr2020,50204690
 TC035002,66192444
 tcsns,43918983
 TCatane,3432806
+tckyoi,140344964
 tcssr_vivianz,35512826
+tcsirvine_crobinson,78064649
 tcubjacobson,27872373
 tcmscxj150,12769212
 tcrawfor,34594678
 tcvallega,34195711
 tclaytonnewforest,31420696
+tch0wdhury,159705716
 tcwalsh123,35262212
 TCCTeacher2,24510688
+tcurly,79667827
 tcsirvine_kwada,34363964
 tcssr_kjew,41644994
 tcurtis1306,35305196
@@ -3986,7 +3990,6 @@ tcfan20,77787634
 tcsirvine_ekim,77795396
 tcsirvine_lchai,77795831
 tcaco,77941279
-tcsirvine_crobinson,78064649
 tcscer_jroberts,78169365
 TCG-nik_gamer8058,78408299
 tcai45,78433580
@@ -4010,7 +4013,6 @@ tcscer_ehernandez,79484825
 tcscer_kdalal,79530687
 tcher37,79539779
 tcrev01,79587670
-tcurly,79667827
 TC711,79886185
 TCA123,80028145
 TCS_group,80093902
@@ -5400,7 +5402,6 @@ TCCM_FA,140038714
 TCLSCA,140266212
 Tc1300,140313551
 TCCC55,140327288
-tckyoi,140344964
 tckuos,140386658
 Tcords2014,140445706
 tcsfost8_alt,140553364

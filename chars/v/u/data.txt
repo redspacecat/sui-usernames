@@ -1,8 +1,11 @@
 VulpixV,51082999
 vubi,24720553
 Vubobinali,33795834
+vuklba,83372130
+Vuus,90018444
 vuvuzela0608,49933966
 vulreth,31535652
+vudeptrai090211,62435761
 vumvumvumerror,30360462
 vulpux,29913188
 Vulpix_Ninetales,49874734
@@ -819,7 +822,6 @@ vukasinvukicevic,61932924
 vuhaidang4ahd,62084545
 Vukgamer2012,62107489
 Vummu123,62410051
-vudeptrai090211,62435761
 Vux-Vux-Lover,62502723
 Vucko98,62525263
 vuongchikien,62628009
@@ -1043,7 +1045,6 @@ Vuankhanh-test,83030752
 Vulturezz,83143692
 VUQUANGMINH-5C,83324234
 vulcan234,83325620
-vuklba,83372130
 vukhanhan000,83606098
 vuducdung5c1,83606880
 vuminhhieu5c1,83606885
@@ -1138,7 +1139,6 @@ VUXVUXOP,88941576
 vugri124,89046798
 vusongvu,89116784
 VulpixShield909,89280604
-Vuus,90018444
 vuonohevonen,90098916
 vuongminhphuc,90195644
 vuphan131211,90344354

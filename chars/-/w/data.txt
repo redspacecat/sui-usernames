@@ -5,26 +5,53 @@
 -Wild_Animations-,127340607
 -WatermeloanTV-,43743514
 -WisabiRoll-,26997724
+-Willow_Afton-,108379486
 -Willowsplash-,10219806
 -Wolf_Hunter-,24673815
 -Winter-Mist-,61267696
+-Wishwash-,62528985
 -WhiteRoses-,49804429
+-waterball-,71853851
 -wasabii-,17438893
+-Wasp-,103768128
 -Warbler-,21945196
+-wxnterbear-,71015984
 -WaffleLord-,27911863
+-wi110w_14659-,147755896
+-WilderAnimator-,104362038
 -Wix-,4006164
 -WoollyBear-,39932870
+-WiIkinsonDA-,163758465
+-Whisper_Willow-,139909957
 -WinterBerry-,17057760
 -WatermeIon,50889384
 -WindyBrook-,26530904
+-Wishtle,143938821
 -WritingForever-,14792622
+-Willow_The_Weaver-,139096487
+-wyntr-,61277652
+-waterliily,78051678
+-Wafflezz-,71310295
 -WafflePaws-,15727683
+-Watatuki_ame-,117655563
+-wxnterr-,88190945
+-WaveWind-,64718270
+-Wolfrella_Dreemurr-,59410072
 -Writer-,10654764
 -Willowstorm-,30893583
+-w1tch-,103450916
 -WinterSky-,20940863
+-Wolf_Mist-,115995098
+-WHAT-THE-HECK-,82241269
 -WaterFlame-,5687954
+-Watergirl,68209501
+-WouldntYouLike-,143691808
+-World_Record-,86477443
+-WAG4519,122202424
 -Wren-,18078950
 -WaffleKitty-,14372967
+-WrensAcorn-,121129032
+-WeAreVietnam-,123895651
 -Warriorcats12-,7313312
 -WarriorsAshmoon-,44298044
 -WaterDroplet-,46180769
@@ -773,7 +800,6 @@
 -wintersunbeingdumb,59216815
 -WoodyBFDI-,59244552
 -WolfyLil-,59308187
--Wolfrella_Dreemurr-,59410072
 -Whis-,59411737
 -WhatDoesThatMean-,59434355
 -WingsOfFireFan-,59435715
@@ -872,7 +898,6 @@
 -WitherSkeleton-Test,61257519
 -wolfclaw-,61267606
 -WindChimes-,61275963
--wyntr-,61277652
 -Wuffles-,61305504
 -WolfyAnimator-,61349305
 -WolfyMoonCollabs_,61349334
@@ -968,7 +993,6 @@
 -Winterheart-,62469338
 -Will_Virus-,62476118
 -WildKitty-,62523732
--Wishwash-,62528985
 -wahoo-,62541886
 -wildflower,62552736
 -wOmbat-tutorials,62604574
@@ -1078,7 +1102,6 @@
 -WaterGirl_2009-,64624707
 -waifu-,64654186
 -WalkingCookie-,64701197
--WaveWind-,64718270
 -wilmctest-,64726814
 -wafflebee-,64726879
 -WhiteBaldHead-,64737644
@@ -1235,7 +1258,6 @@
 -weirddude-,68144171
 -Windows-98-,68163272
 -wispy-,68182880
--Watergirl,68209501
 -waifu,68250217
 -wolfiegirl_gatcha-,68294084
 -Windstorm-,68324338
@@ -1394,7 +1416,6 @@
 -WynterX-,70955270
 -WolfyGacha-,70967875
 -wanderanimator-,71000963
--wxnterbear-,71015984
 -Wilbur-Soot-,71035640
 -wonders_is_dumb,71059761
 -Warrior-Cats-Fan-,71069019
@@ -1412,7 +1433,6 @@
 -Wonderinq,71252581
 -Wolf_Pack-,71260096
 -WillowWolfTSP-,71280431
--Wafflezz-,71310295
 -WaterKitten206-,71318329
 -WildOwl-,71321988
 -WorkingwithKandE-,71376695
@@ -1438,7 +1458,6 @@
 -wolfAnimator67-,71706506
 -Warriors_Forever,71730224
 -WWking-,71803682
--waterball-,71853851
 -warrioranimations-,71881634
 -Warg,71881664
 -Wayv-,71892580
@@ -1717,7 +1736,6 @@
 -Whisperinq-,77943958
 -Will_Solace,77963309
 -white1,77979586
--waterliily,78051678
 -Woahdarcs-,78111946
 -Whisperpup-,78137025
 -Weeb_Drawz-,78153790
@@ -1865,7 +1883,6 @@
 -WolfStudios-,82072641
 -weaviinq,82133440
 -Welp45-,82168623
--WHAT-THE-HECK-,82241269
 -Water-Drops-,82275727
 -warriortwixcat-,82320132
 -Weisiv-,82321254
@@ -1974,7 +1991,6 @@
 -WolfieTheWolf-,86291439
 -wxiinter,86361333
 -Wacky47-,86451417
--World_Record-,86477443
 -WritingIsCool-,86549067
 -WOB_Studios-,86600962
 -wh,86615305
@@ -2039,7 +2055,6 @@
 -wxffle--,88144670
 -WolfyTheWolf-,88147447
 -Wendy_Corduroy,88187511
--wxnterr-,88190945
 -Win-Soft-,88209758
 -WoIffi,88217702
 -Windless-,88218605
@@ -2471,7 +2486,6 @@
 -wxter-fxlls-,103284976
 -Winter_Vibes-,103297962
 -walk-to-Poland-,103314477
--w1tch-,103450916
 -Wild-Horse-,103619940
 -w1ldfire-,103620921
 -Wolfnight-,103636131
@@ -2479,7 +2493,6 @@
 -WritingDream_,103642994
 -waterbirb,103665534
 -wobuxihuanni-,103705994
--Wasp-,103768128
 -watermelon-delight-,103773975
 -Water-Dog-,103831195
 -wterfall-,103961794
@@ -2489,7 +2502,6 @@
 -Wrenlow-,104229278
 -Willow_Tail-,104252399
 -wxllxw-,104330924
--WilderAnimator-,104362038
 -wolfe_plays-,104414781
 -WolfCatDragon-,104425316
 -winterbunny,104476901
@@ -2656,7 +2668,6 @@
 -WonderlandPuppy-,108279851
 -World_Cup-,108350207
 -woodleafthecat5920-,108364938
--Willow_Afton-,108379486
 -w-zi_nai-w-,108382145
 -Waffle-Kitten-,108387153
 -WoF_Animated_Series,108397966
@@ -2852,7 +2863,6 @@
 -Willow209-,115805826
 -whiteb3rry-,115813750
 -WestWoodsAnimated-,115982159
--Wolf_Mist-,115995098
 -wingzzzz-,115998548
 -waffle-_toons,116000703
 -Weirdthings-,116008592
@@ -2913,7 +2923,6 @@
 -weldon-,117582888
 -WingsOfFireGal-,117609411
 -wonyoung,117622211
--Watatuki_ame-,117655563
 -Wobbledog-,117677013
 -wafflefollows-,117697533
 -WWolf_Animator-,117716540
@@ -2987,7 +2996,6 @@
 -Wolf-Team-,121008669
 -Wolf-Pup-,121063733
 -Wildflow3r-,121096367
--WrensAcorn-,121129032
 -whadup,121282683
 -Wintery-moon-,121286082
 -Willow-2890,121286551
@@ -3009,7 +3017,6 @@
 -wanya-0427,122067681
 -wandering-witch-,122126817
 -white-daisy-,122192324
--WAG4519,122202424
 -windyseas-,122243996
 -willow_creates-,122249190
 -wwjd,122253171
@@ -3036,7 +3043,6 @@
 -WildCatto-,123749453
 -WDs,123834862
 -WeaselToons-,123884876
--WeAreVietnam-,123895651
 -WillSolace--,123965579
 -WimpyCat-,123977309
 -WoffIe-,123980931
@@ -3265,7 +3271,6 @@
 -WallytheDinosaur-,138843822
 -WolfDust-,138863095
 -WinnIaesthetic-,139017970
--Willow_The_Weaver-,139096487
 -Widmist-,139167528
 -WHYY_MEE-797-,139298532
 -WhatTheSigma-,139302911
@@ -3285,7 +3290,6 @@
 -w0mp-w0mp-,139860135
 -WilderOlds-,139861475
 -wanda_max1m0ff-,139866710
--Whisper_Willow-,139909957
 -WhAiLl-,139958645
 -WaterToonz-,140004675
 -WADOMI-,140011021

@@ -1,3 +1,4 @@
+cz_tsr,62283710
 czarnyluczmik,20198811
 Czarasm,32089536
 czkarate,31024580
@@ -1286,7 +1287,6 @@ czechpay000_test,61708869
 CzechosIovakia,61991868
 czach07,62139451
 CZEDRIC_1,62251605
-cz_tsr,62283710
 czhczt,62453979
 CZTUUZTFZF,62563159
 Czeslawtracz,62818968

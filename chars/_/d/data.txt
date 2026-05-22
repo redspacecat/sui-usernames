@@ -1,8 +1,22 @@
 _DANimations_,125707963
 _DragonsAreCool_,92625252
 _Dollify_Maker_,61234802
+_Denei_,119282025
+_DISK_,113787468
+_DangerToons_,100103548
+_Disney_Aesthetics_,80242688
+_Dewie,136810274
+_DragonDraws_,60830414
+_Diamond-Joseph_,160451045
+_Dawn-Claw_,66041528
+_Dragonfruit,74416766
+_dovel_,96585376
+_dradra0330_,158153747
+_Darkpelt_,146708628
 _Duckii_,32501990
+_Doey-the-Doughman_,150573874
 _DR-ALPHYS_,17112719
+_DoesScratchApprove_,113300067
 _DJ_James_,7523284
 _Dark_Warrior,47232524
 _Depressed-Midnight_,21790447
@@ -802,7 +816,6 @@ _diya_,60810931
 _Dr-WD-Gaster_,60816147
 _Donthugmeimscared_,60821719
 _descendents_lover_,60827154
-_DragonDraws_,60830414
 _Do_You_Know_Me_,60837206
 _Delaware_SH_,60838169
 _DylanTheHyper_,60914140
@@ -946,7 +959,6 @@ _Deathstroke,65934667
 _DJ_Hacker_,65968652
 _DreamCoder_,66020162
 _darksideofthemoon_,66032496
-_Dawn-Claw_,66041528
 _DEad_GirlyGIrl,66044672
 _dandeloin_,66140013
 _DeeVeeDee_,66190130
@@ -1159,7 +1171,6 @@ _delete_,74301346
 _D4rlthinz_,74329996
 _dabis_baby_sister,74387642
 _Dead,74404291
-_Dragonfruit,74416766
 _Dumb_Rat_,74485454
 _DANNDY_,74520545
 _Duman_01_,74575140
@@ -1311,7 +1322,6 @@ _DreamerSquad_,80059233
 _Denki-_-Kaminari_,80133972
 _defender_,80135385
 _Disney-aesthetics_,80242618
-_Disney_Aesthetics_,80242688
 _dis_is_emily_,80294164
 _Dog-queen_,80298698
 _dogantula_,80299367
@@ -1604,7 +1614,6 @@ _DevilSpirit,96354961
 _Darkgaze_,96429188
 _Dready_,96471668
 _dontclickonthis--,96544657
-_dovel_,96585376
 _devarT00s,96715542
 _Dino_king_,96733297
 _DaffyDuck_,96785345
@@ -1680,7 +1689,6 @@ _dragOn--,99927188
 _deraJ2029,99985531
 _dar1aaaa,100068130
 _DONT-TALK-TO-ME_,100095627
-_DangerToons_,100103548
 _Des,100137852
 _Dietersson_,100220378
 _DarkAnxl_,100248106
@@ -1914,7 +1922,6 @@ _Dusk-Everlight_,113117221
 _danielamunoz_,113124183
 _dark-latex-wolf_,113174397
 _da_odd_scratcher_,113276327
-_DoesScratchApprove_,113300067
 _Duolingo_Scratch_,113314797
 _Dogs3_,113331709
 _DY-4bros,113357241
@@ -1924,7 +1931,6 @@ _Duolingo_Oficial_,113595761
 _dragonqueenOfTheSea,113689375
 _DLC_,113779561
 _DeadlyHonks,113780119
-_DISK_,113787468
 _DARKSTALKER_1,114035133
 _Denki-Kiri_,114055188
 _deiks_,114191283
@@ -2002,7 +2008,6 @@ _doodle_cat_1000,118998710
 _DUMB_CAT_,119137571
 _DaReelSunny_,119181574
 _Da_Lover_,119268373
-_Denei_,119282025
 _DarkWaters_,119300492
 _dark_VOID_,119303232
 _d0llzi-3nj0yer,119575921
@@ -2249,7 +2254,6 @@ _DaReelWren_,136548631
 _Dragon32,136564083
 _DamarSlime_,136763890
 _Du0ngL3VN_,136784414
-_Dewie,136810274
 _Dry_Bones_,136958016
 _DNS_,137110679
 _Douxie_,137121972

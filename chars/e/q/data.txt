@@ -1,7 +1,11 @@
 Equmi,142123072
 Equidas,45416795
+EqqDoq,100014840
 eqez,18596335
+eqgoh,77080502
+equestrian5810,56007769
 eqtassskn,24291480
+Equestrian-,69010358
 equinoxx,15791605
 EquestrianFate,2371125
 Equinox_Impossible,34378392
@@ -700,7 +704,6 @@ EquineLover101,55737336
 eqin0698,55821583
 EQCminecraft,55888991
 EQUMinecraft6347,55897474
-equestrian5810,56007769
 EQTurtle1,56380008
 equipedelanature,56633586
 EquinoxDrip,56665735
@@ -794,7 +797,6 @@ equitation14,68346121
 EQPower,68619660
 eqea,68838470
 Equestriana_77,69005031
-Equestrian-,69010358
 EQD,69026251
 Equestrian73,69152790
 eqr351,69196019
@@ -845,7 +847,6 @@ Equinoczz,76092989
 EqicMan,76379449
 EQMEQM,76815944
 Eqshadow,77049505
-eqgoh,77080502
 Eqwerty1,77101376
 Equality4ever,77321224
 Equestria-Girls,77418277
@@ -1047,7 +1048,6 @@ equw,99061922
 eq14573,99077936
 eqsqq,99113870
 Equestrian_Edits,99353827
-EqqDoq,100014840
 EquinePwr339,100146339
 EquinePwr24,100146484
 eqcesiahh2,100484862

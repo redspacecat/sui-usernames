@@ -16,44 +16,91 @@ global-games,133687752
 glacierfalls,63304770
 Gliim,69737302
 GlacierDog92,39269612
+glitcX,101232021
 GlizzyGobbler765,64677269
 Glocke0,62306422
+glowinq_snnowflakes,91362145
 GLiTcHy_LlMaDoD,95922683
 glowingeagle,41001862
 glitter_caticorn,28200729
 glassytears,45746963
+GlimmeringOcean,109633493
 Glurt97,5001012
+glomgoldy,59035253
+Glass_Sans,75896187
 glenmorpher,44391911
 glass_foxes,76341101
 Glurpi,39826782
+glcwsets,134524736
 gleslie456,22781306
+GlowinqStarz,82487581
+Glitch_Brandon,56463807
+Gl1tch_Trap,71859148
+GL11B,164898604
 glitchfinder,488025
+Glassman196,76696412
 Glitter-Gears,35944680
+glozu,110329191
 glitchyDJ,39048621
+glcwlace,112461254
 gloom-,19160592
 GlynnKirk,20312137
+glowingstarr,67867273
+GlitchUare,8588914
 GlitterGirlyGirl12,17990947
 glsnuzn,23379929
-GlitchUare,8588914
+Glamr0ck_Ch1ca,127083757
+glazed-donuts,65767124
 Gloves6767,46009715
+gloomYkiDz,90154209
+glacialsal24,102366433
+Gl1tcheePickleCat,151451378
 glittersprinkles,17090055
+glacierfails,66909296
 GlitchyShadow137,4576167
+GlitchyWulf,71884889
+gloop_,60561040
+Glimmer_Boookaboo,112087043
 gliu,807844
+Glitter-Pink-Rose,128148272
 GlitchyZorua,14447357
+Glitchiboy,81675053
+gloryandperil,68490566
+GlitchTheFox_UwU,75425521
+GloryFirestar,128688501
+GLOSSIIxCUPID,103626508
 GlitchTale_Asriel,21592633
 glwaters1,22388438
+GLlTCHCOREE--,83630576
+GliTchKid83,108869535
+GlowingPenguin,81407939
+glossygamiing-,70913326
+GlitchyXStuidos,95285862
+glossfully,63788137
+glistr,92601945
 Glitched_Gamer,30671766
 glortias,35822015
 glossybby,50361997
+Glacial_The_IceWing,106351147
 GlossyCherry,34012167
+Glaretheseawing,61084651
 gloryfromwof,52005695
+glowinq-,68102779
 gliddenj,50972489
+GlisteningDew,73465914
 glitterforce76,41384947
+glowinday,95186069
 Globert1998,6546732
+glitch_1205,149132698
+GlamRock_FreDie8,142120694
 Glittery_Flamingo,29901955
+Glitchtrap18,70351980
 globaI,24566014
+Glitchtnt,66594243
 GlitchUare-Games,11277678
+Glaceon_diamond,129896514
 gleamiinq,30762438
+glitter_jackal,117420853
 GlassComedian,9543086
 GLDboy75,17756501
 Glitchy20,26811401
@@ -6412,7 +6459,6 @@ Glitchy2_and_Candy,56412545
 Gladisanimations,56419314
 glichtrap571,56447508
 GLK4,56448749
-Glitch_Brandon,56463807
 Glitch_ReonTowerz,56494946
 GlitchWolf85,56503356
 Glin228,56511538
@@ -6618,7 +6664,6 @@ Glitchyabyss2,59002858
 glaixy,59008412
 GlitchZOnScratch,59010789
 gloomynightiingxle,59011634
-glomgoldy,59035253
 glamindierock,59037801
 GlitterGlam393,59040284
 Gloverlord,59041145
@@ -6786,7 +6831,6 @@ Gloryyyyyyy,60529679
 Glorywasblockedguys,60529813
 globyallthaway,60543756
 Glitcherman2000,60557515
-gloop_,60561040
 GlassesTV,60572926
 GlitterCatz,60576339
 GlowingDarkCat,60585135
@@ -6865,7 +6909,6 @@ Glitch-NyanV,61079468
 GLMAGR29,61081638
 Glebka_Magin,61081686
 glug891,61081779
-Glaretheseawing,61084651
 glasscrownes,61101465
 GlyciaLima,61120074
 Glitchyabyss3,61149606
@@ -7253,7 +7296,6 @@ Glenn_Quagmire_Real,63736189
 Glitchyglith,63755679
 Glitchy_Gamer091,63766267
 Glitchin_Noobs,63779394
-glossfully,63788137
 Glossy_SparklingBoba,63788653
 GlowShoeGotMuted-_-,63795401
 gl30lord,63814713
@@ -7481,7 +7523,6 @@ glitchedshadows,65749067
 glennd130,65755354
 glitchtrap_was_here,65756181
 glizzyguzzler,65759948
-glazed-donuts,65767124
 GL1TCHYG1RL666,65792824
 glitchgirl25,65797426
 Glitterprincess2020,65799980
@@ -7580,7 +7621,6 @@ gllano4b,66554281
 Glaceon08,66574848
 gliffpetch,66576087
 gloves_is_cool,66581161
-Glitchtnt,66594243
 GloriousSky,66603142
 glitterkitten13,66606624
 GLADITOR_1928,66618052
@@ -7621,7 +7661,6 @@ glimpedits,66883081
 GlazingPotato,66884853
 glitter_coding,66889912
 glitteruni1,66893037
-glacierfails,66909296
 GLooggle,66913432
 Glammaija,66914102
 GlitchFile429__,66914180
@@ -7700,7 +7739,6 @@ Glee_Fan_Page,67830761
 glory-567,67839633
 Globox177,67839771
 glittery_1423,67852482
-glowingstarr,67867273
 GluedKitty,67879025
 GL4CTICST4RS,67882451
 Glorite7,67885174
@@ -7725,7 +7763,6 @@ Gladiolus12,68062719
 Glitch_playzRoblox,68065178
 gluey_is_the_best,68079633
 Glurk5904,68083454
-glowinq-,68102779
 glrcentral,68104000
 glr1central,68104007
 GlitchPanda,68133228
@@ -7796,7 +7833,6 @@ Gl0rthegod_haHa,68462677
 GLor_xD,68462745
 Glaitchy,68469745
 GlowingVoid,68480906
-gloryandperil,68490566
 GlideAnimations,68490712
 glxry-,68492757
 Glam_shockdemon,68493629
@@ -8056,7 +8092,6 @@ GlebKravchenko,70341721
 glitch_king-,70344984
 GloomyTwo567,70347759
 Glliter_fairy,70351397
-Glitchtrap18,70351980
 glayahypolitebda,70352815
 Glassen321,70371857
 GlitchedRift,70378182
@@ -8129,7 +8164,6 @@ GloryAnimates,70864171
 Glittercat4026,70866886
 GlicheyGirl,70901654
 GlaceonblueberryAak,70903697
-glossygamiing-,70913326
 GLAAUS,70914003
 glasmay1,70920232
 GlobalStickman,70921876
@@ -8250,12 +8284,10 @@ glxtchcore,71803695
 Gliitz,71807789
 Glob_Glo_Gab_Galab,71808076
 Glapas,71855905
-Gl1tch_Trap,71859148
 gladyst5018,71868465
 gladycoder,71874202
 GlitchRat-GlitchTrap,71874303
 GlizzyGoblin_Test,71882970
-GlitchyWulf,71884889
 glitter_gamer987,71886934
 GlitchOut4978,71892994
 Glenda_23,71894423
@@ -8413,7 +8445,6 @@ GLynn4b,73409882
 GL982,73452996
 GlitchedFoxy,73453882
 Gloriaz_greny_beans2,73460039
-GlisteningDew,73465914
 gladiator306,73472405
 GlamLockFreddy,73527624
 Glasses_boy2026,73529753
@@ -8577,7 +8608,6 @@ GlitterBreeze007,75357300
 glyfics,75388194
 Glossiii,75390186
 GLesch11,75424141
-GlitchTheFox_UwU,75425521
 GLDEROSE21,75426748
 Glitterguts,75432219
 GlitchtrapGlitches,75462447
@@ -8621,7 +8651,6 @@ glossiebubbles,75871705
 GliderTV,75877655
 GluePiece,75886293
 GlitchSans_Broken,75895830
-Glass_Sans,75896187
 GLITTER9294,75915550
 GlitterUnicorn247,75916499
 Glitched-_,75922699
@@ -8699,7 +8728,6 @@ Glich_Girl_154,76675528
 GlitterForce11231,76676376
 Glorygorry,76689344
 Glitchtrap_666,76696392
-Glassman196,76696412
 gleibman12,76696857
 Global-Warming,76701079
 GlisteningDay,76716143
@@ -9159,7 +9187,6 @@ GleCar1p4,81389407
 GLOBI2020,81394310
 Glitch7251,81396472
 GL4CIER_FanAccount,81400317
-GlowingPenguin,81407939
 glamorouscarrots17,81416775
 Glossy-ice,81426046
 GLITCHER1050,81483617
@@ -9186,7 +9213,6 @@ GlidingPheonix,81657919
 GLOrY1389,81659282
 GLORYJHL,81659930
 glomie2,81668259
-Glitchiboy,81675053
 glossyocean,81694201
 gloglogalab,81738303
 GloatingNarcissist,81755607
@@ -9254,7 +9280,6 @@ GladysBerejiklian,82434793
 Glizi3_ctaf8,82438937
 glichmelody,82455540
 Globy12345,82475115
-GlowinqStarz,82487581
 glizzyman1616,82488973
 glorydabest,82494446
 Glizzy_gobbler89,82525320
@@ -9334,7 +9359,6 @@ GloriousPixel,83516359
 GL15325,83558073
 glebowitz28,83571366
 gladiator1234567,83613422
-GLlTCHCOREE--,83630576
 GLS2011,83645787
 GloriaCodesInScratch,83647147
 GLSDANCER-C,83653284
@@ -9879,7 +9903,6 @@ glxssygirl_,90141085
 GloryToCoolStuff,90141850
 glaurel,90142641
 glizzyzay,90152462
-gloomYkiDz,90154209
 glovez,90155172
 Gllitersparklse,90176281
 Gleb_mii5555,90191232
@@ -9987,7 +10010,6 @@ Gloob_the_Fifth,91323490
 GLitChXero,91328953
 GlitterPuppy99,91330317
 Glamrock-freddy123,91344625
-glowinq_snnowflakes,91362145
 Gloriousfuture1120,91379065
 Glitter_Kitty_Meow,91382945
 Glanfam,91391640
@@ -10100,7 +10122,6 @@ glnr_okl,92518187
 Global_games_studio,92533373
 glizzygobler52,92574796
 Glizzy-Goldfish,92587551
-glistr,92601945
 Gliched_Bacon,92602188
 GlimmerGirlzgroup,92609562
 glowinqsxnshines,92641920
@@ -10326,7 +10347,6 @@ Glivince_inscratch2,95127879
 glicher3,95157484
 globoreporter,95160387
 glasses_1,95169262
-glowinday,95186069
 GLMM-RD,95187029
 GLARY1,95202196
 GlitchDev,95204359
@@ -10337,7 +10357,6 @@ GlichMine2,95255896
 glichtrap1030,95258119
 Gloomy-Summers,95270194
 glacean,95275703
-GlitchyXStuidos,95285862
 glowiqq-,95287520
 Glamrock_Chica_Pizza,95328622
 glitch-Reaper,95344178
@@ -10863,7 +10882,6 @@ Glizzys_for_life,101208460
 GleamingGecko,101209106
 Gloom--,101215850
 glizzyman5000,101231551
-glitcX,101232021
 glowing-shadows,101232289
 Glitch_K_O,101283456
 GLITCH3R_GxRL,101302373
@@ -10956,7 +10974,6 @@ Glitchyyayagaga,102286679
 Glaceon4335,102349097
 Gladiion_,102362803
 GloryIsSoHot,102365607
-glacialsal24,102366433
 Glitchgirl39,102391706
 gluerun,102402032
 glitterIsBack,102411435
@@ -11059,7 +11076,6 @@ glitch_creates,103524390
 gladiators123,103535127
 glifffqatch,103555840
 gls4eva,103615372
-GLOSSIIxCUPID,103626508
 gleamez,103633368
 glazedonut3000,103677391
 glizzyclag,103689387
@@ -11331,7 +11347,6 @@ GlossyxSprinkles,106324135
 glamrock-balora,106327286
 gloryyy22,106328276
 GlitterSparkle082813,106340749
-Glacial_The_IceWing,106351147
 Glamrock_Foxy1000,106365023
 glitcX_py,106368928
 glosuka,106397076
@@ -11553,7 +11568,6 @@ glitch-doors2012,108752129
 GL_a_DOS,108805176
 glitchyko,108854976
 Glitchtrap1000,108869454
-GliTchKid83,108869535
 glue11111,108874497
 Gldeng23,108887997
 GL1TCH101010,108894537
@@ -11612,7 +11626,6 @@ Gl1tchG4ming_GG,109561124
 Gloomy_kid89,109574925
 GLITCH_TECH213,109589302
 Glue_face,109596942
-GlimmeringOcean,109633493
 glowingstar226,109635210
 GlitchyboiYT4,109643975
 glitch103444,109651485
@@ -11664,7 +11677,6 @@ glichout7657,110291081
 glowyii,110308747
 glue_consumer,110321533
 glacial444,110324176
-glozu,110329191
 glowcatt,110329868
 gleb15052012,110346597
 gleb17082012,110346622
@@ -11825,7 +11837,6 @@ Glitterytacocat,111976724
 GLACEONANNA7EE_ALT,112012830
 Glalactical,112066708
 Glugly_Gecko,112085365
-Glimmer_Boookaboo,112087043
 glitch415,112092773
 GlitchedShadow1,112121423
 glitterslayqueen,112154500
@@ -11845,7 +11856,6 @@ Glorkish_James,112350809
 Gleebb,112380255
 GloriaVermillion,112392106
 GLAMSWAGGYL1FE,112417328
-glcwlace,112461254
 glaceaucaramel_lol,112503104
 Glvalien,112526133
 Glory-Games,112534992
@@ -12222,7 +12232,6 @@ Glitch_2437_,117344322
 GloomBokoblin,117354471
 Glieb25,117385738
 GlitchyLikesSpinning,117401569
-glitter_jackal,117420853
 GLU_16_,117425290
 Glailie_glaceon,117439114
 GLITCH_NOTFAKE,117457547
@@ -12883,7 +12892,6 @@ Glitch-2,127026349
 Gleedancer,127039345
 Gloopy_doopy094,127055295
 GLdigital,127071746
-Glamr0ck_Ch1ca,127083757
 glorbYT,127084173
 Glamr0ck_Fa1th,127088596
 GLITCHJX,127096870
@@ -12984,7 +12992,6 @@ gleebydeebybeeby,128120134
 Glamr0ck-Fredy_Rea1,128137712
 GlueComany,128144902
 GloomTauXy,128145048
-Glitter-Pink-Rose,128148272
 GlitchToons2024,128176211
 glugenheimeristt,128184196
 Glennario1,128190056
@@ -13029,7 +13036,6 @@ glitchedout12345,128540478
 Glamrock_Studio1432,128547571
 Glamrock_Studios1,128550015
 glitchedpeko,128619946
-GloryFirestar,128688501
 Glamrock_helpi,128698056
 GlacierZ4,128760872
 Glitched_Grunt,128763343
@@ -13115,7 +13121,6 @@ Glitchy_Guy32,129808513
 glidingobjects,129841263
 GLitCheD_oUt590,129853943
 glitch165,129858288
-Glaceon_diamond,129896514
 Glitch_IDK,129963026
 GLITCH_245,129983743
 glundIefoot1234,129986521
@@ -13301,7 +13306,6 @@ Glyphers,134505918
 Glorysun1,134512816
 glozonesslaveslave,134519715
 glinglerizz,134521507
-glcwsets,134524736
 GleamScape,134531440
 GlitchCatsFriend,134557075
 GlowingGarlic19,134599989
@@ -13576,5 +13580,4 @@ GlowGlitch,141977077
 Glap555,142085963
 Glitched_C0D3,142100211
 GlistenTheMirror24,142100486
-GlamRock_FreDie8,142120694
 Glitchy-Ch3vstar,142319105

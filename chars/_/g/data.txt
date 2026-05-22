@@ -2,6 +2,15 @@ _GoodScratcher_,75516382
 _Georgepiggy_,60422480
 _goldwing_,77457080
 _GARNETCommander_,19944770
+_GachaRose_,79790881
+_glitchtale_sans_,83208862
+_Girl_Who_LOVES_Art,79285750
+_Geography__,103543736
+_Glitch,57234943
+_Ghost_Kid_,94590534
+_galaxy_star_cat_,143218209
+_Golden_RetreaverPup,146767185
+_Gammy,140416563
 _Gingerbread_,18103671
 _G4mer_,34494509
 _GalaxyKitty_,45311428
@@ -542,7 +551,6 @@ _Griffpach_______,56893158
 _gh,56911344
 _Gabesaysbork122_,57074207
 _Griffen_,57196725
-_Glitch,57234943
 _GM,57381103
 _Glacinder_,57423838
 _GreystripeGirl564_,57456955
@@ -985,7 +993,6 @@ _Glitchy-Glitch_,79163637
 _Gacha-Coffee_,79235000
 _GirlFriend_123,79263774
 _Gemini_0806_,79280963
-_Girl_Who_LOVES_Art,79285750
 _GRRRRRR_,79300815
 _GhostFace_,79358608
 _GalaxyMoonlight_,79368569
@@ -993,7 +1000,6 @@ _G2,79577678
 _GiyuTomioka_,79602851
 _gr8PG3,79659391
 _gr8PG4,79659412
-_GachaRose_,79790881
 _Ghosty_Got_Tired_,79824429
 _Ghosthium_,79868443
 _Gulia_,79912555
@@ -1045,7 +1051,6 @@ _ggg_ggg_,82848016
 _gyee4362_TESTINGZ,82977502
 _Glxtch_,83040622
 _Geno-Sans,83192148
-_glitchtale_sans_,83208862
 _goofygoober_,83220355
 _GhostBoi_,83221966
 _Gameknight999_,83360632
@@ -1216,7 +1221,6 @@ _GriffpatchsWife_,94255966
 _GreenBird_,94416260
 _glitterrr,94517695
 _GachaTrix_,94561002
-_Ghost_Kid_,94590534
 _galaxywolfs_,94596689
 _Genshin_Impact_,94615920
 _G-A-B-Y_1,94677408
@@ -1351,7 +1355,6 @@ _GreenRainbowFriend_,103310721
 _ghost_of_scratch_,103342257
 _guillotine,103445525
 _geography_,103542355
-_Geography__,103543736
 _Gotti,103600086
 _gerce,103622524
 _Ghazt-,103624023
@@ -1772,7 +1775,6 @@ _Girl-got-jokes_,140328197
 _Gourmand_,140334084
 _genesis-,140392497
 _gregjamesslur,140396478
-_Gammy,140416563
 _Gold-AvM_-,140424022
 _GooseFX_,140488946
 _griffpatch1_,140548027

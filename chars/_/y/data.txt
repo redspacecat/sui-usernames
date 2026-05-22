@@ -1,4 +1,13 @@
 _YourAveragePerson_,32926405
+_yncore_,169951869
+_YUPT,109659129
+_Yuuka_,108143463
+_Yuno_official_,140842460
+_y_n_,84196743
+_Y0K0_,147616390
+_yaoxoxo,147333437
+_YashiroNene_,61642503
+_yuki_chan,119589023
 _youtubeN1,3954248
 _YourTemptingTyrant_,46022020
 _Yukari_,21518982
@@ -184,7 +193,6 @@ _Yugi_muto_,61238713
 _YourFriend_,61287386
 _Yeet_Games_,61347884
 _Yukitsu-chan_,61381139
-_YashiroNene_,61642503
 _yuutaltuti_,61657066
 _Your-Friend_,61864204
 _Your_Friend__,61890053
@@ -328,7 +336,6 @@ _YURUFUWA_,83096359
 _yeppyxeep,83672945
 _YarikOg_,83869806
 _Yurily-Chan11_,84151398
-_y_n_,84196743
 _YANKEE_,84352185
 _YL,84717184
 _yummy_potatoes_,84770820
@@ -525,7 +532,6 @@ _yume,107404137
 _Yukari_miau,107460512
 _YASHI__,107791246
 _yura---mahi_,107879696
-_Yuuka_,108143463
 _You-Everywhere,108160569
 _y_u_j_i_,108407070
 _yeo_,108445609
@@ -543,7 +549,6 @@ _Yume-Online_,109446258
 _yukinose_,109473397
 _YIPPIEE_,109550632
 _yui__,109565976
-_YUPT,109659129
 _Yuryx-,109668251
 _yakuruto_,109826732
 _your_normal_cat_,109865738
@@ -626,7 +631,6 @@ _yours_-,119266892
 _yozakura,119285674
 _Yae_Miko,119300253
 _Yoonwoo_,119453993
-_yuki_chan,119589023
 _yunito_,120572451
 _your_local_furry_-,120654039
 _yuzu_LOVE,121239979
@@ -757,7 +761,6 @@ _Yuina-Hoshikawa_,140531856
 _yurarine_art,140609059
 _YoUri_official,140680684
 _YourRandomFollower_,140763569
-_Yuno_official_,140842460
 _YAM1TENSI_,140848787
 _your-silly-fox_,140988809
 _YUNARO_,141425084

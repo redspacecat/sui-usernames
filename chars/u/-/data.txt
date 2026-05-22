@@ -1,7 +1,12 @@
 U-Y-I2,123837945
 U-Y-I3,124882357
 U-08,62315125
+U-Y-Scratch,131728477
 U-N-I-C-O-R-N,2919482
+u-za-jyannkenn,125160774
+u-tanbenpibenpi,118710218
+u-tangenki398,150635127
+U-NOS,76163335
 u-san21,49139398
 U-mad-bro-O_O,32590071
 u-618,27310985
@@ -196,7 +201,6 @@ U-x-U,74272828
 u-zu,74567061
 u-pa---,74627948
 U-TOM_sub,75474385
-U-NOS,76163335
 U-Are-My-World,76301282
 u-ndefined,76395799
 U-R-SuS,76439284
@@ -342,7 +346,6 @@ U-KM,117893183
 U-TYAN1,117915248
 U-R-A-A-K-A,118233455
 u-r-s-p-e-c-i-a-l,118459682
-u-tanbenpibenpi,118710218
 u-10_or_something,119652283
 U-x-U_huu,119731970
 u-nn-ko-daisuki,121305053
@@ -353,7 +356,6 @@ u-ellie2088-u,123640043
 u-tanngenkigenki,124418161
 u-tarsabu,124557257
 U-tann_Polupo,125005647
-u-za-jyannkenn,125160774
 u-tanpo-po,125361853
 u-tan11,125508770
 u-tan_E131_god,125578828

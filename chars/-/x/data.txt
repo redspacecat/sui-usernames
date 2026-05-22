@@ -1,5 +1,20 @@
 -Xaf-,39368169
+-X-Z,168759438
+-XStxrShiineX-,89070027
 -Xuantistic-,87732921
+-Xenity-,72708143
+-Xaos-,144174943
+-X_Master_A-,61497908
+-Xx_I4mGh0st_xX-,117022896
+-XTELLA_,158454679
+-xochiuas-,158925559
+-xXCoding_MaestroXx-,59204373
+-xerq-,63370762
+-Xflykitten-,142575317
+-xzx-,72074436
+-xXCaspianXx-,113260539
+-Xyra-,100964701
+-Xala-,96754188
 -Xclaim-,38421566
 -XNapstatonAndAtomX-,17105136
 -X-Tale_Sans-,50059087
@@ -310,7 +325,6 @@
 -XxVectorxX-,59180843
 -Xx_Friend_xX-,59192091
 -xX_Rocky_Xx-,59197356
--xXCoding_MaestroXx-,59204373
 -XxLegalxX-,59484986
 -xXNightstarXx-,59530431
 -x0x-,59579482
@@ -352,7 +366,6 @@
 -xXThornXx-,61380268
 -XtremeGames-,61470534
 -X_Vintage-,61478115
--X_Master_A-,61497908
 -X_Hatdoom-,61523611
 -XxArianatorxX-,61542800
 -xXFrostbiteXx-,61616984
@@ -421,7 +434,6 @@
 -x-ShadowTiger-x-,63154813
 -xPP-,63331752
 -x_0-aminations-,63336884
--xerq-,63370762
 -xXHoneyBeeXx-,63394379
 -X_Strider-,63423006
 -xShadowLightx-,63497133
@@ -621,7 +633,6 @@
 -Xx-MoonStar-xX-,71885846
 -XC-FoxWolf-CX-,71914476
 -x-foxy-x-,72034636
--xzx-,72074436
 -xxmusicxx-,72078418
 -xXTrxppy_TrxshXx-,72212974
 -Xyro,72239502
@@ -637,7 +648,6 @@
 -xDaisy-,72677439
 -XIPEN-,72682422
 -xSparkyx-,72702360
--Xenity-,72708143
 -xXallieXx-,72740062
 -xXArtMakerXx-,72780084
 -Xin,72852290
@@ -1051,7 +1061,6 @@
 -xXwillowtreesXx-,88852912
 -xLyricalx-,88919549
 -XsonicfnfX-,89055397
--XStxrShiineX-,89070027
 -x1te,89076163
 -xrchardaesthetiqs-,89136624
 -XTerminate-,89139223
@@ -1189,7 +1198,6 @@
 -XxxPurpleVoidxxX-,96724845
 -XxUr_baexX-,96736778
 -xiaotiinqq-,96746514
--Xala-,96754188
 -Xx_jade_xX-,96780021
 -XKakashi_HatakeX-,96823483
 -X-Nezuko_Kamado-X-,96846013
@@ -1274,7 +1282,6 @@
 -xLuvl1-,100706595
 -xX-Loki-Xx-,100725858
 -x-Kuromi-x-,100856806
--Xyra-,100964701
 -XGravity-,101041943
 -xx-TheShipped-xx-,101143621
 -Xx_Raj_xX-,101177745
@@ -1490,7 +1497,6 @@
 -xX_Lumity_Xx-,113028790
 -XX-Devinka-XX-,113053625
 -xiulan,113202586
--xXCaspianXx-,113260539
 -Xx-Infinite_Alt-xX-,113345519
 -XasterZaps-,113361116
 -xZiggyx-,113439071
@@ -1551,7 +1557,6 @@
 -xcorp-,116959798
 -xoxoaesthetic-,117007782
 -XtremeToons-,117013011
--Xx_I4mGh0st_xX-,117022896
 -xcorp_alt-,117095905
 -XxGlamrock-FoxyxX-,117117427
 -xHenryx-,117145775

@@ -6,28 +6,103 @@ _-Lupe-_,63668126
 _-charlie_-,94056089
 _-Dreamer-_,59121932
 _-duckies-_,87526641
-_-Terraized-_,27714428
+_--Blackpink--_,76597456
 _-TheAndOnly-_,2706250
+_-Terraized-_,27714428
+_--umi-official--_,136265196
 _-Nutmeg-_,21722495
+_-THEREALjevil_-,63295046
+_-irodori_raimu_OwO,150923122
 _-Poisonous-_,39955472
-_-Ember-_,44469959
 _-Goldenfeather_-,158939270
+_-Ember-_,44469959
 _-RaySunshine-_,86786620
+_-RumiHuntrix-_,162712271
 _-_-F4F_-_-,120736071
+_-OwO_-,67822391
+_-Ars0n-_,157973287
+_--KPOP-FANGIRL--_,89220485
+_-------_------_,128746997
 _-Error-_,15950722
+_-FenFren-_,87861272
+_---Eclipse---_,140094652
 _-Summit-_,8863400
+_-Echomist-_,102361917
+_-S0NIC-_,149716638
+_-HazingRoses-_,68990353
 _-Snowy-_,51985112
+_-H1k1m0_T0ga_-,123622975
+_----Katsuki----_,67175622
+_-GlamrockBonnie-_,89197413
+_-_-Hey-_-_,87700309
+_-_FNF_MONI_-_,103732427
 _-Starboy-_,38695763
 _-aesthetics-_,30557666
+_-Pinecone-_,165033056
+_-MikanTsumuki-_,100947032
+_-Seesaw-_,85820715
+_-goldarrow-_,58126105
+_-HopefulStar-_,154939708
 _-TRASHcan-_,43627592
+_-Nautical-_,128330912
+_-buttercake-_,117686909
+_-Greada-_,80098363
+_-DJR-_,140440221
+_-_Mango_-_,155624065
 _-minty-_,41439315
+_-particle-_,78846403
+_-BlueStorm-_,112275556
 _--Peridot--_,20070068
+_-Horse-Girl-_,116186498
+_-TH4TL0SER-_,126805826
+_-CrystalCoder-_,79455622
+_-RolePlayer-_,123897974
+_-B1U3NCHANTM3NTS-_,143834893
 _-CinnamonArrow-_,50016448
+_-Ambersun_-,141472563
+_-Rosette-_,132215366
+_-Violex-_,74892260
+_-ShadowLord-_,107535752
+_-CoolTanokifan173-_,98668698
+_--Shigaraki--_,114782366
+_-DiceFX-_,107419788
+_-_AanyaReddyPeru_-_,91529708
+_-SunkenSoul-_,54382579
+_-Serif-_,129241813
+_-Axo-Raptor-_,74949803
+_-Yuu6-Ruu6_oO,165643681
 _-Cream-_,23165692
+_-Xavierr-_,126344618
 _-Saturn-_,28552427
+_-pinkii-_,106901006
+_-nor-_,164661097
+_-lexy-_,142265558
+_-_Freebies_-_,100422551
+_-0Sunshine0-_,104055943
 _-NovaStar-_,28602648
+_-DreamingClouds-_,105408918
 _-_-Purple-_-_,44151597
+_-Silly-_,101717378
+_-ValX-_,97608595
+_-05kappa_FX-_,102857484
+_-Hirasame-_,137239304
+_-hurin-_,140812273
+_-skylarr-_,98499628
+_-Keefe-_,137272380
+_-MoonClaw-_,111625289
 _-_-Frisk-_-_,25493035
+_-Mio_Kit-_,159815134
+_-Abel-_,142773396
+_-Crimson_Afton-_,109116843
+_-diamondtoffee-_,79993657
+_-Snack-_,142781503
+_-Snek-_,62007187
+_-Summer-Tansy-_,156614470
+_-meh-___-,122398742
+_-_Pantherz_-_,149773094
+_-xX-Xx-_,69724192
+_-Luna-Eclipse-_,139910701
+_-Moon1ight-_,162232142
 _-__-_,13781532
 _-_LuvYouALatte_-_,27068904
 _-BlackEyes-_,30296719
@@ -1346,7 +1421,6 @@ _-n-_,54247719
 _-Christina-_,54269106
 _-Nintendo-_,54311451
 _-Pacifist-FIower-_,54379120
-_-SunkenSoul-_,54382579
 _-Dabi-Todoroki-_-,54404381
 _-Azurelight-_,54417714
 _-in-or-out-_,54417911
@@ -1495,7 +1569,6 @@ _-Pac-Man-_,58097587
 _-Guacamole-_,58102321
 _-Interdimensional-_,58102814
 _-Swiftgaze-_,58122684
-_-goldarrow-_,58126105
 _-Keith-_,58143766
 _-inky_-,58150716
 _-_Lucy_-_,58189751
@@ -1885,7 +1958,6 @@ _-Billy-_,61987959
 _-Bonfire-_,61992711
 _-IceFox-_,62000708
 _-Vibes-_,62006669
-_-Snek-_,62007187
 _-_-67719,62020210
 _-berry-_,62022324
 _-Suki-_,62042663
@@ -2084,7 +2156,6 @@ _-Sora_Kun-_,63251581
 _--honeybee--_,63255808
 _-_-_-_--_-_-_-_,63284234
 _-HappilyEverAfter-_,63287123
-_-THEREALjevil_-,63295046
 _-Autumny-_,63295383
 _-amv-_,63336190
 _-Whispersong-_,63341015
@@ -2493,7 +2564,6 @@ _-MichealAftonMute-_,67165190
 _-RashRaccon-_,67167429
 _-Vann-_,67169771
 _-CAMBAM-_,67172025
-_----Katsuki----_,67175622
 _-_AOA_-_,67213938
 _-Willow_Wolf-_,67375822
 _-RedCat-_,67463682
@@ -2522,7 +2592,6 @@ _-Cats_Eye_Marble-_,67765749
 _-Teddy-is-on-_,67767820
 _--BasicallyAlexa--_,67814385
 _-_Billie-Eilish_-_,67822145
-_-OwO_-,67822391
 _-Ima-Banana-_,67829027
 _-u-w-u-_,67829213
 _-Ginerva-Weasley-_,67834486
@@ -2634,7 +2703,6 @@ _-ghostbur-_,68943468
 _-Parvati-Patil-_,68953406
 _-Nagini1942-RULES-_,68953990
 _-__lol__-_,68957341
-_-HazingRoses-_,68990353
 _-Nev-Is-cool-_,69006205
 _-Ticci_Toby-_,69015810
 _-IMORTAL-_,69023124
@@ -2765,7 +2833,6 @@ _-OuO-_,69714409
 _-_Depression-_-,69715147
 _--Stalkleaf--_,69716995
 _-Dovahkiin-_,69719767
-_-xX-Xx-_,69724192
 _-Shark-_,69730197
 _-_dove_-_,69732112
 _-Lararocket-_,69763001
@@ -3289,14 +3356,12 @@ _-_Programmer_-_,74838172
 _-Mellow-_,74884101
 _-6ix-_,74886308
 _--Shoto_Todoroki--_,74887282
-_-Violex-_,74892260
 _-jadeWest-_,74896777
 _-Willowheart-_,74898907
 _-Liftoff-_,74900030
 _--Kitsune--_,74926352
 _-gggg-_,74943733
 _-_Eliza_-_,74949397
-_-Axo-Raptor-_,74949803
 _-Gacha-girl-_,74953315
 _-Ruvyzvat-_,74960933
 _-KokichiOma-_,74973051
@@ -3450,7 +3515,6 @@ _-elephant_sloth-_,76547002
 _-_-zoom-_-_,76563889
 _-HermionaGranger_-,76580089
 _-Penguingirl-_,76596871
-_--Blackpink--_,76597456
 _-_2D_-_,76617608
 _-cake-pop-_,76623622
 _-chwki-_,76630812
@@ -3706,7 +3770,6 @@ _-_--__--_-__-__--,78827386
 _-Kitty__Lover-_,78831827
 _-Failure-_,78833386
 _-Levi-Ackerman-_,78841223
-_-particle-_,78846403
 _-Moana-_,78864824
 _-nnutt-_,78867950
 _-Anna_Banana-_,78877489
@@ -3794,7 +3857,6 @@ _--milk--_,79443725
 _-Mirage-_,79449547
 _-BlueBell-_,79451853
 _-KiwiFruit-_,79454339
-_-CrystalCoder-_,79455622
 _-greed_-,79464583
 _-Iavender-_,79469651
 _--_Applejack_--_,79471861
@@ -3881,7 +3943,6 @@ _---Felix---_,79979840
 _-Cloverpatch-_,79985698
 _----Cinderpelt---,79988956
 _-ShinobuKocho-_,79989610
-_-diamondtoffee-_,79993657
 _-NixonThePuppy-_,80008190
 _-_Froggie_-_,80015238
 _-LilaCat-_,80030839
@@ -3896,7 +3957,6 @@ _-ItzCJ-_,80085663
 _-DustTrust-Sans-_,80085704
 _-_lightbulb_-_,80088673
 _-shoyo_hinata09-_,80090089
-_-Greada-_,80098363
 _-Paimon-_,80102496
 _-LemonPop-_,80106165
 _-Koala-Lover-_,80113451
@@ -4336,7 +4396,6 @@ _-Isa-_,85762225
 _-Solaris-_,85767957
 _-Music_Box-_,85795178
 _-Endeavor-_,85810497
-_-Seesaw-_,85820715
 _--hecker--_,85833925
 _-processing-_,85858000
 _-scorpio-_,85879147
@@ -4500,7 +4559,6 @@ _-_Akuma_-_,87642525
 _-Whoah-_,87660151
 _-Last-Game-_,87661379
 _-Crash-_,87692901
-_-_-Hey-_-_,87700309
 _-Aesthetix-_,87700517
 _-goosies-_,87713108
 _-_--scratch--_-_,87715791
@@ -4532,7 +4590,6 @@ _-Chris_-,87849581
 _-666-666-666-_,87851398
 _-Caty-_,87855431
 _-Denki-_-Kaminari-_,87860514
-_-FenFren-_,87861272
 _-DemonicWoof-_,87869653
 _--ITZY--_,87870781
 _-casperthewolf-_,87878505
@@ -4657,11 +4714,9 @@ _-Twilight_Sunset-_,89124354
 _-MeggaCrybaby-_,89131456
 _-_-_ScratchCat_-_-_,89132640
 _-Sunset-Shimmer-_,89141300
-_-GlamrockBonnie-_,89197413
 _-GAMEOVER-_,89201069
 _-_-Hey_-_-,89201654
 _-Straw-berry-MIlk-_,89208705
-_--KPOP-FANGIRL--_,89220485
 _-Sunny_Starscout-_,89226046
 _-Rainbow_Shimmer-_,89235751
 _-Rare_Shimmer-_,89236222
@@ -4903,7 +4958,6 @@ _--peppermint--_,91478325
 _-_Projects_-_,91486616
 _-Skeleton-_,91505452
 _-Moonstream-_,91513318
-_-_AanyaReddyPeru_-_,91529708
 _--JoinScratch--_,91576207
 _-_NintendoKirby_-_,91590752
 _--Viper--_,91604379
@@ -5497,7 +5551,6 @@ _-_mystery-_-,97589951
 _-Abomination-_,97595096
 _-Joe-Biden-_,97598305
 _-Craftee-_,97598421
-_-ValX-_,97608595
 _--_--__,97614410
 _--Naruto_Uzumaki--_,97614710
 _-NampCoder-_,97615808
@@ -5629,7 +5682,6 @@ _-Tommy_Holland-_,98456972
 _-Aubrey-_,98486400
 _-Kale-_,98497031
 _-H-E-Y-_,98499151
-_-skylarr-_,98499628
 _-xxXfishyXxx-_,98515883
 _--Siri--_,98520744
 _-CorpseSans-_,98525678
@@ -5648,7 +5700,6 @@ _-V1C0VV-,98658646
 _-_Snowtail_-_,98663973
 _-Sunshine_-,98664928
 _-bluebxrry-_,98667334
-_-CoolTanokifan173-_,98668698
 _-RaiNa-_,98669889
 _-_Atlas_-_,98675781
 _-MeowMeow_-,98678458
@@ -5837,7 +5888,6 @@ _-Crystal-_Caves_-,100352448
 _-Obunga-_,100353607
 _-Kagome-_,100361679
 _-LogoKing3-_,100393338
-_-_Freebies_-_,100422551
 _-Kokushibo_-,100431659
 _-alex-__,100434006
 _--_--Duce_--_--,100436963
@@ -5895,7 +5945,6 @@ _-_Shampoo_-_,100890766
 _-sylvvie-_,100922531
 _--Tyc--_,100932441
 _-LiIacpath-_,100935089
-_-MikanTsumuki-_,100947032
 _--Fuji--_,100963777
 _--Squid--_,101021201
 _-Boba_Axolotl-_,101037878
@@ -5962,7 +6011,6 @@ _-Buuju_-,101651416
 _-_-_Dream_-_-_,101658693
 _-StrawberrieMilk-_,101667230
 _-EXPUNGED-_,101712226
-_-Silly-_,101717378
 _-Marine-_,101720127
 _-Sanrio-Hina-_,101731544
 _---Micheal_Afton_--,101735225
@@ -6016,7 +6064,6 @@ _-AsyaErmis-_,102266371
 _-_-_Charlie_-_-_,102291988
 _-beep-boop-_,102294300
 _-Toadette-_,102346874
-_-Echomist-_,102361917
 _-Chillz-_,102363209
 _-Green_-,102365428
 _-Eclipse-Stars-_,102366292
@@ -6066,7 +6113,6 @@ _--VanillaCream--_,102847630
 _-Lilacpath-_Test-_,102852051
 _-HuTao-_,102853034
 _-daia-_,102857320
-_-05kappa_FX-_,102857484
 _--YourLocalWilby--_,102869352
 _--_Bird_--_,102872714
 _-_Izuku,102875969
@@ -6150,7 +6196,6 @@ _-Mistake-_,103714953
 _-hello_goodbye-_,103718579
 _-Alice-Gachaz-_,103723089
 _-NULL-G1RLFR1END-_,103728925
-_-_FNF_MONI_-_,103732427
 _-GWDFl-_,103733781
 _-XILING-_,103737528
 _-cartoon-gf-_,103737804
@@ -6176,7 +6221,6 @@ _-Papyrus-,104015593
 _-Shining-Altaria-_,104017500
 _-Fake_Smile-_,104021951
 _-Icerose-_,104036908
-_-0Sunshine0-_,104055943
 _-BestScratchErEVA_-,104058610
 _-_okk,104061356
 _-Weirdo-_TvT,104064599
@@ -6335,7 +6379,6 @@ _--CaptainPrime--_,105395501
 _-_-_-HuskyTamanna_-,105399067
 _-Anymous-_,105402322
 _-Starflame-_,105404335
-_-DreamingClouds-_,105408918
 _-HappyDays_-,105412095
 _-_-Violet-_-_,105415795
 _-Streber-_,105465185
@@ -6552,7 +6595,6 @@ _-Camouille-_,106854896
 _-_-Clockwork-_-_,106855333
 _-Musical-_,106868342
 _-sweetboba-_,106880142
-_-pinkii-_,106901006
 _-_-Kirby-_-_,106903323
 _-Kanae_Kocho-_,106913077
 _-Hyde-_,106927727
@@ -6613,7 +6655,6 @@ _-Honey-Tail-_,107384200
 _-webdriver-torso-_,107387420
 _-crazygoose-_,107387435
 _-leno-_,107400804
-_-DiceFX-_,107419788
 _-Guoba-_,107429289
 _-Yaemiko-_,107431866
 _-Obsidian-_,107436377
@@ -6629,7 +6670,6 @@ _-ChocolateCow-_,107491799
 _-_-Bunny-_-_,107495338
 _-Makiroll-_,107505981
 _-XX-,107510085
-_-ShadowLord-_,107535752
 _-murasaki,107539783
 _-Antonio-_,107539978
 _-Snow-Aesthetics-_,107586765
@@ -6811,7 +6851,6 @@ _-ui-_,109081337
 _-_Streber_-_,109111697
 _--AngelSuki--_,109112245
 _-Jean-_,109112395
-_-Crimson_Afton-_,109116843
 _--minus--gf--_,109120001
 _-TordLarsson-_,109131060
 _-SCARYSPIDER-_,109150685
@@ -7011,7 +7050,6 @@ _-FUTURE__SKATER-_,111556387
 _-Kingclawthorne-_,111563858
 _-Kiki_-,111617742
 _-bagels-_,111624859
-_-MoonClaw-_,111625289
 _-_-Lele-_-_,111630216
 _-CountedStar-_,111632395
 _-Kiss_Me_Please-_,111634122
@@ -7059,7 +7097,6 @@ _-_pokemonboi_-_,112256496
 _-saruda-_,112262811
 _-_Lilystar_-_,112267588
 _-CloudPuff-_,112271234
-_-BlueStorm-_,112275556
 _--Wednesday--_,112279417
 _-pastel-lemon-_,112283504
 _-BS-Mobile-_,112283953
@@ -7308,7 +7345,6 @@ _--Chrissy--_,114723215
 _-PopcornPuppy-_,114733694
 _-xXSunniiXx-_,114736566
 _-Ayala-_,114737756
-_--Shigaraki--_,114782366
 _-RazorBlade-_,114816127
 _-Mikasa-Ackerman-_,114820652
 _-Tin-_,114866030
@@ -7419,7 +7455,6 @@ _-H1NA-_,116157456
 _-Realitea-_,116168345
 _-OliverDraws-_,116183685
 _-_LunarEclipse_-_,116184129
-_-Horse-Girl-_,116186498
 _-yumeka-_,116188709
 _-Cup-head-_,116231159
 _-tango-_,116238900
@@ -7613,7 +7648,6 @@ _-_-Tv-dandelion-_-_,117651094
 _-_Kur0m1_-_,117659617
 _-zero,117679049
 _--George--_,117682883
-_-buttercake-_,117686909
 _-Akane-Aoi-_,117688682
 _-Mistyy,117693005
 _-Creative_T00ns-_,117703354
@@ -7979,7 +8013,6 @@ _-robloxian-_,122315283
 _-WolfFog-_,122387013
 _-TheGod-_,122387883
 _-SCP-4X-_,122394181
-_-meh-___-,122398742
 _-SoftLight-_,122401782
 _-Classic-Sans-_,122409726
 _-Ghost-Cat-_,122447151
@@ -8065,7 +8098,6 @@ _-our-WRLD-_,123546182
 _-Ciera-_,123547908
 _-shingouki0000-_,123593404
 _-Mello_-,123606172
-_-H1k1m0_T0ga_-,123622975
 _-__---_________---_,123624069
 _-LUN4-_,123647957
 _-Dinji-Hedgehog-_,123668467
@@ -8089,7 +8121,6 @@ _-Onyx_,123891419
 _-Candelavra-_,123892715
 _-Rune-_,123896013
 _-Rune-sub-_,123896290
-_-RolePlayer-_,123897974
 _-pxstel-_,123898463
 _-Bunny-girl-_,123905983
 _-Bunnygirl-_,123912380
@@ -8326,7 +8357,6 @@ _-TheGamerGuy-_,126303099
 _-Echo_song-_,126305815
 _-RealBreadMan-_,126314970
 _--Scorpion--_,126344499
-_-Xavierr-_,126344618
 _-_-_-willow-_-_-_,126354757
 _-Bac0n-_,126356527
 _-billy_bob_Joe-_,126359066
@@ -8384,7 +8414,6 @@ _-_doolz_-_,126788959
 _-SliverPearl-_,126791253
 _-cake_-,126794688
 _-lover-xoxo-_,126800524
-_-TH4TL0SER-_,126805826
 _-PurpMint-_,126824873
 _-JaidenTV-_,126828274
 _-MA-_1,126828436
@@ -8562,7 +8591,6 @@ _-Feather-Wish-_,128275605
 _-Gelatin,128284024
 _-Sstar-_,128328694
 _-_Cool_-_,128329279
-_-Nautical-_,128330912
 _-Evander-_,128343281
 _-_Sparrowwing_-_,128356206
 _-Gray_Stripe-_,128363256
@@ -8608,7 +8636,6 @@ _-Sunny--Honey-_,128710757
 _-FreeFollows-_,128718363
 _-Delilah--,128723152
 _-saamon-_,128736715
-_-------_------_,128746997
 _-Desertduo-_,128762994
 _-X3n0phan3_-,128766089
 _-Elcypaws_-,128774452
@@ -8649,7 +8676,6 @@ _-Hawks--,129158287
 _-I_am_speed-_,129192185
 _-RussianEmpire-_,129197846
 _-C0RRUP73D-_,129228190
-_-Serif-_,129241813
 _-CuddlePuff-_,129243853
 _-DaRealQueenGlory-_,129254332
 _-sparkz-_,129257998
@@ -8895,7 +8921,6 @@ _--Starrbit--_,132197164
 _-star-burst-_,132206350
 _-Starzie-_,132208476
 _-AngelCupcake-_,132212080
-_-Rosette-_,132215366
 _-BlueArchive-_,132232977
 _-Spud-_,132269913
 _-Pest-_,132269922
@@ -9191,7 +9216,6 @@ _-Michael_-_Afton-_,136235646
 _-UTA_-,136237841
 _-Retsel-_,136241010
 _--kitcat--_,136245509
-_--umi-official--_,136265196
 _-_China_-_,136279342
 _-LogoMaker-_,136312660
 _-Surge_the_Tenrec-_,136327987
@@ -9270,9 +9294,7 @@ _-Rodrick_Heffley-_,137211504
 _-LunaLuna-_,137216102
 _-OrangeWolf-_,137221832
 _-preppy_-,137223205
-_-Hirasame-_,137239304
 _--Arrow--_,137239721
-_-Keefe-_,137272380
 _-Closet-Demon-_,137307455
 _-_Material_-_,137310822
 _-_UnicornPuppet_-_,137325662
@@ -9452,7 +9474,6 @@ _-Maisie_-,139890314
 _-biscotti-_,139903455
 _--Yoon--_,139904061
 _-sunflowerx-_,139905466
-_-Luna-Eclipse-_,139910701
 _---Lulu---_,139939024
 _-SIeepy_-_Dreams-_,139941851
 _-Luci,139955787
@@ -9470,7 +9491,6 @@ _--Bluewind--_,140042254
 _-asteria-_,140048749
 _-Zoldyck-_,140063079
 _-silverstream-,140067262
-_---Eclipse---_,140094652
 _-Purple_Trex-_,140099448
 _-GameX,140100432
 _--Graystripe--_,140141779
@@ -9501,7 +9521,6 @@ _-_Rose-the-kitty_-_,140392585
 _-Sols_RNG_-,140398542
 _-dragon_-,140414805
 _-aesthetic_peach-_,140419047
-_-DJR-_,140440221
 _-_-_-Luna-_-_-_,140452557
 _-_Ayano_Aishi_-_,140455519
 _-NAMUAMI-_,140470839
@@ -9546,7 +9565,6 @@ _-DragonSlayer-_,140796158
 _-no-one-,140797381
 _-starshade-_,140797679
 _-Nooldes-_Chan,140803004
-_-hurin-_,140812273
 _-_Vesper_-_,140823867
 _-k1ittysh1ggy-_,140830867
 _-HoneyPie-_,140849124
@@ -9630,5 +9648,4 @@ _--Spottedleaf--_,142206336
 _-___---_,142206341
 _-_Faye_-_,142238016
 _-LoveJW-_,142253838
-_-lexy-_,142265558
 _-Sky__,142321531

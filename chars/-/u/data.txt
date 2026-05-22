@@ -3,8 +3,14 @@
 -UltraProgrammer-,68277214
 -Useless-,29603698
 -Unlucky-Toons-,91971748
+-UntoastedToast-,139088374
 -umituki-kurage-,117584376
+-umesyuda-,109758751
 -UnderswapSans-,16345420
+-Uri-,156569742
+-Una13-,151971923
+-UltraCoolStudios-,140554926
+-UrLocalPinkBall-,163868375
 -UnderFreshSans-,20508347
 -UnderFell-,23908802
 -UltraToons-,12874670
@@ -1234,7 +1240,6 @@
 -uwu-furry-,109542424
 -uichan-,109673562
 -Unknown_Scratch-Er-,109737893
--umesyuda-,109758751
 -umiushi-,109823940
 -UnmAsked-,109843680
 -UnknownHester-,109854256
@@ -1505,7 +1510,6 @@
 -Upcoming-,138287759
 -Uni-Scratch-,138429728
 -Unicorn_Cupcake-,139083332
--UntoastedToast-,139088374
 -UNCERTAINCY-,139164696
 -Uzi-is-cool-,139368032
 -uR_LocAL_pErSon-,139503253
@@ -1522,7 +1526,6 @@
 -Utugi-,140384096
 -Universe_Projects-,140430013
 -UM1TA-,140525938
--UltraCoolStudios-,140554926
 -UltraCoolAlt-,140555485
 -UserTheScratcher1-,140699359
 -urayama4-,140712246

@@ -1,6 +1,14 @@
 OY760,112125943
+oyakodonnsan,115181796
 oyunmakinesi,26053800
+oyama78,144660337
+oyajisann,79040434
+oystercreek49,82086246
+oyaemonn,121293369
+oyasaipotetti0424,158157633
 OyunKONSOLU41,48270119
+oywmwcwmdwdn,147760516
+OyasumiYT,126207414
 oyku53,39145589
 Oyun_Bozan_Oznur,21758524
 Oynxclaws,25100453
@@ -715,7 +723,6 @@ OYUNMOTORU,78426390
 Oyungemisi1859,78518069
 oylesine_biri_,78574625
 oyuncunettv,78652301
-oyajisann,79040434
 OYUNKUTUSU1234_FAN,79066512
 oyst123,79080251
 oyunyapiyorum123,79131042
@@ -747,7 +754,6 @@ OYY2108,81594411
 oyayetherockstar,81759499
 oyunypn13,82029058
 oystercreek02,82086228
-oystercreek49,82086246
 oystercreek01,82086261
 oystercreek03,82086264
 oystercreek09,82086268
@@ -1039,7 +1045,6 @@ OYUNCU-EFE9-2,114677712
 OY760_alt,115055321
 OY96_alt,115055336
 OY820,115055359
-oyakodonnsan,115181796
 oylebikullanici,115649152
 oyku-2012,115673547
 Oyunseven-Yusuf,115779115
@@ -1062,7 +1067,6 @@ OyunKuduzu2,119375350
 oyattosann,120009702
 oyfrdtfiujojkv,121201611
 oydyotoyi,121254268
-oyaemonn,121293369
 oyafumi,121540254
 oyruusek0320,121751886
 oyasumii-_,122116397
@@ -1077,7 +1081,6 @@ oyuncu17607,125381296
 oyakodon1211,125939001
 Oyori12345,125996006
 oyabin99,126068977
-OyasumiYT,126207414
 oystersis,126441826
 oyrbc,126511502
 Oyster-Da-Cat,126601683

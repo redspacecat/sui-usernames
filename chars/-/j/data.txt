@@ -10,12 +10,30 @@
 -Jie-,3325352
 -Jello,72992362
 -JacobExists-,127609541
+-JustNewt-,102361854
+-jerrysbaitshop-,157859372
 -JustLikeSugar-,21253826
+-JeweledSky-,57542907
 -Jayfire-,13588006
+-Jade-Ninja-,88347935
+-JustStorm-,97096674
+-JAPANESE_PEOPLE-,91336235
+-JoshHutcherson,127497678
+-Jensen-,82734016
+-JadeFox-,81234102
+-Jammmer-,80842749
+-JackieLantern-,62068835
 -Jazzberry-,23258812
 -Juniper-,19259654
 -JellyDonut-,32295169
+-jazzmine-,61315562
+-jaydan-,124738232
+-Jaded_Wolf-,135414942
+-Josi-,71671821
+-Just_Chloe-,114208782
 -J-HopeSprite-,41099183
+-JloAu-,104624461
+-JJbroAnimates-,103866349
 -Jetpack-,22184592
 -Jhon_The_Tem-,14047603
 -Jacinth-,13282153
@@ -540,7 +558,6 @@
 -jjo,57208141
 -JS_Test-,57386656
 -JS_Reshare-,57386930
--JeweledSky-,57542907
 -JexxyJeremix-,57562642
 -jason99-,57701269
 -JeremyCreates-,57719463
@@ -650,7 +667,6 @@
 -JosephJoestar-,61294442
 -Jaliyah-,61296348
 -JoshuaStudios-,61313318
--jazzmine-,61315562
 -jamjamj-,61335164
 -JayfeatherWolf-,61419762
 -jolly-rancher-,61443140
@@ -686,7 +702,6 @@
 -JustAnimations-,62035093
 -JuIia_Victor-,62044495
 -Julia_Victor-2,62044725
--JackieLantern-,62068835
 -JungleCoder-,62079312
 -JackAnimations-,62102366
 -joelbates98,62103948
@@ -1095,7 +1110,6 @@
 -j-j-k-,71611357
 -juneberry-,71645092
 -JuiceAnimations-,71652192
--Josi-,71671821
 -Jer-,71677426
 -JimmytheOreo-,71680482
 -justausername,71684564
@@ -1386,7 +1400,6 @@
 -JustAnAccount-,80725957
 -jesus_christ--,80784443
 -Jana_Banana-,80832215
--Jammmer-,80842749
 -JuariaWorld-,80853164
 -JarofMapleSyrup-,80908350
 -JerryTheChicken-,80926277
@@ -1400,7 +1413,6 @@
 -JuicyBeetle-,81130873
 -jeremy-loh-yong,81211534
 -Jroxil-,81226217
--JadeFox-,81234102
 -JoysWeirdAlt-,81251413
 -JackWalten-,81328222
 -jaycat--,81374421
@@ -1442,7 +1454,6 @@
 -JungkookieARMY-,82648724
 -Jenxie,82656192
 -JustSimply,82714712
--Jensen-,82734016
 -Jotaro-Overheaven-,82762050
 -Juleka-_-Couffaine-,82785073
 -Jiogoy-Nany-Niny-,82824529
@@ -1565,7 +1576,6 @@
 -jingerly,88339215
 -JB0-,88342073
 -Jesus_Is_God-,88347894
--Jade-Ninja-,88347935
 -JUNKO_EN0SHIMA-,88379555
 -Juniperberries-,88425810
 -Jenlisa_BFFS,88432773
@@ -1626,7 +1636,6 @@
 -Jennie-Kim-,91329048
 -Jingle_Bell-,91332727
 -J_A_M-,91333096
--JAPANESE_PEOPLE-,91336235
 -Javacrack,91430653
 -jayfeather101,91455441
 -Jschltt-,91504230
@@ -1760,7 +1769,6 @@
 -jul_flo-,97033583
 -jaccAnt-,97080776
 -JamFX,97087129
--JustStorm-,97096674
 -Jimin-ahh-,97102349
 -Jsab999Jr-,97157180
 -JunkMail-,97184722
@@ -1894,7 +1902,6 @@
 -jgames6409-,102289002
 -Joypoplinx-,102318947
 -JIANGYULAN-,102321077
--JustNewt-,102361854
 -JimmyIsBad-,102370564
 -Just_YN-,102379165
 -JellieBeanie-,102405145
@@ -1930,7 +1937,6 @@
 -Jay959Test-,103723018
 -Jadens,103777696
 -Jxde-West-,103830049
--JJbroAnimates-,103866349
 -Jelly_jam-,103931258
 -JJbroGames-,103957937
 -jcniiper,104017930
@@ -1945,7 +1951,6 @@
 -ja_de-,104514365
 -Justa_Taco-,104526706
 -Juliana_Violet-,104582304
--JloAu-,104624461
 -Jerrie-Here-,104639322
 -Jungkook97-,104651413
 -JOJOLIEN-,104653708
@@ -2181,7 +2186,6 @@
 -justarandomsoscer-,114173642
 -juniper-the-goat-,114191855
 -JamJamz-,114194751
--Just_Chloe-,114208782
 -Josh_Madin-,114238590
 -JavaIsKool-,114354011
 -jxe,114364534
@@ -2407,7 +2411,6 @@
 -jcuikii,124537542
 -JimmyTheFly-,124574691
 -ja-duch-,124594468
--jaydan-,124738232
 -joshtheking-,124746105
 -javapro-,124746343
 -Judas_Angel-,124772512
@@ -2484,7 +2487,6 @@
 -JosephPlays-,127340409
 -J1ro-kyoka-,127348055
 -JumpingFox-,127466272
--JoshHutcherson,127497678
 -Jodel-,127517373
 -JustAnotherGamer-,127565990
 -Jacklyn-The-Wolf-,127584580
@@ -2609,7 +2611,6 @@
 -JOLLI_DRAWZ-,135085455
 -Jasmine-The-witch-,135097603
 -JordanArtss-,135292930
--Jaded_Wolf-,135414942
 -jujujujuju,135536436
 -jive-,135540939
 -jingletunes-spam,135632257
